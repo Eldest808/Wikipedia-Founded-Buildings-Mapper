@@ -1,0 +1,2839 @@
+=============================================
+  Wikipedia "Founded" Buildings Mapper
+  (Focused only on founded/established dates)
+=============================================
+Starting search for buildings with 'founded' / 'established' dates...
+
+
+Crawling category: Buildings ...
+
+Crawling category: Skyscrapers ...
+✓ Found: Skyscraper → Founded: 1980
+✓ Found: Council on Vertical Urbanism → Founded: 1969
+✓ Found: Early skyscrapers → Founded: 1913
+✓ Found: Skyscraper Museum → Founded: 1996
+✓ Found: SkyscraperCity → Founded: 2002
+
+Crawling category: Skyscrapers by city ...
+
+Crawling category: Skyscrapers by country and city ...
+
+Crawling category: Skyscrapers in Australia by city ...
+
+Crawling category: Skyscraper office buildings in Australia by city ...
+
+Crawling category: Skyscraper office buildings in Adelaide ...
+✓ Found: Grenfell Centre → Founded: 1970
+✓ Found: RAA Place → Founded: 1988
+
+Crawling category: Skyscraper office buildings in Brisbane ...
+✓ Found: Riverside Centre, Brisbane → Founded: 1846
+
+Crawling category: Skyscraper office buildings in Melbourne ...
+✓ Found: Melbourne Central Shopping Centre → Founded: 1888
+✓ Found: Nauru House → Founded: 1972
+
+Crawling category: Skyscraper office buildings in Perth, Western Australia ...
+
+Crawling category: Skyscraper office buildings in Sydney ...
+✓ Found: Scots Church, Sydney → Founded: 1826
+
+Crawling category: Skyscrapers in Adelaide ...
+
+Crawling category: Skyscrapers in Brisbane ...
+
+Crawling category: Skyscrapers in Canberra ...
+
+Crawling category: Skyscrapers in Darwin, Northern Territory ...
+
+Crawling category: Skyscrapers on the Gold Coast, Queensland ...
+
+Crawling category: Skyscrapers in Melbourne ...
+
+Crawling category: Skyscraper office buildings in Melbourne ...
+✓ Found: Melbourne Central Shopping Centre → Founded: 1888
+✓ Found: Nauru House → Founded: 1972
+
+Crawling category: Skyscrapers in Perth, Western Australia ...
+
+Crawling category: Skyscraper office buildings in Perth, Western Australia ...
+
+Crawling category: Skyscrapers in Sydney ...
+✓ Found: City Mutual Life Assurance Building → Founded: 1927
+✓ Found: Crown Sydney → Founded: 2020
+
+Crawling category: Skyscraper office buildings in Sydney ...
+✓ Found: Scots Church, Sydney → Founded: 1826
+
+Crawling category: Skyscrapers in Brazil by city ...
+
+Crawling category: Skyscrapers in Rio de Janeiro (city) ...
+
+Crawling category: Skyscrapers in Salvador, Bahia ...
+
+Crawling category: Skyscrapers in São Paulo ...
+✓ Found: Edifício Grande Avenida → Founded: 1964
+✓ Found: Itaú Cultural → Founded: 7505
+✓ Found: Sampaio Moreira Building → Founded: 1890
+
+Crawling category: Skyscrapers in Canada by populated place ...
+
+Crawling category: Skyscraper office buildings in Canada by populated place ...
+
+Crawling category: Skyscraper office buildings in Calgary ...
+
+Crawling category: Skyscraper office buildings in Edmonton ...
+✓ Found: Canadian Western Bank → Founded: 1988
+
+Crawling category: Skyscraper office buildings in Montreal ...
+✓ Found: Place Ville Marie → Founded: 1962
+
+Crawling category: Skyscraper office buildings in Toronto ...
+✓ Found: Manulife Centre → Founded: 1946
+✓ Found: Maple Leaf Square → Founded: 2007
+✓ Found: Toronto Eaton Centre → Founded: 1960
+✓ Found: Toronto-Dominion Centre → Founded: 1969
+
+Crawling category: Skyscraper office buildings in Vancouver ...
+
+Crawling category: Skyscrapers in Calgary ...
+
+Crawling category: Skyscraper office buildings in Calgary ...
+
+Crawling category: Skyscrapers in Edmonton ...
+
+Crawling category: Skyscraper office buildings in Edmonton ...
+✓ Found: Canadian Western Bank → Founded: 1988
+
+Crawling category: Skyscrapers in Montreal ...
+
+Crawling category: Skyscraper office buildings in Montreal ...
+✓ Found: Place Ville Marie → Founded: 1962
+
+Crawling category: Skyscrapers in Ottawa ...
+
+Crawling category: Skyscrapers in Toronto ...
+✓ Found: List of tallest buildings in Toronto → Founded: 2001
+
+Crawling category: Skyscraper office buildings in Toronto ...
+✓ Found: Manulife Centre → Founded: 1946
+✓ Found: Maple Leaf Square → Founded: 2007
+✓ Found: Toronto Eaton Centre → Founded: 1960
+✓ Found: Toronto-Dominion Centre → Founded: 1969
+
+Crawling category: Residential skyscrapers in Toronto ...
+✓ Found: Crescent Town → Founded: 1933
+✓ Found: Manulife Centre → Founded: 1946
+✓ Found: Maple Leaf Square → Founded: 2007
+✓ Found: One Bloor West → Founded: 2015
+
+Crawling category: Skyscrapers in Vancouver ...
+✓ Found: List of tallest buildings in Vancouver → Founded: 1989
+
+Crawling category: Skyscraper office buildings in Vancouver ...
+
+Crawling category: Skyscrapers in Windsor, Ontario ...
+
+Crawling category: Skyscrapers in Winnipeg ...
+
+Crawling category: Skyscrapers in China by city ...
+
+Crawling category: Skyscraper hotels in China by city ...
+
+Crawling category: Skyscraper hotels in Beijing ...
+✓ Found: China World Trade Center → Founded: 1985
+
+Crawling category: Skyscraper hotels in Changsha ...
+
+Crawling category: Skyscraper hotels in Chengdu ...
+
+Crawling category: Skyscraper hotels in Chongqing ...
+
+Crawling category: Skyscraper hotels in Dalian ...
+
+Crawling category: Skyscraper hotels in Guangzhou ...
+
+Crawling category: Skyscraper hotels in Hangzhou ...
+
+Crawling category: Skyscraper hotels in Hong Kong ...
+✓ Found: The Peninsula Hong Kong → Founded: 1924
+
+Crawling category: Skyscraper hotels in Macau ...
+✓ Found: MGM Macau → Founded: 2024
+
+Crawling category: Skyscraper hotels in Nanjing ...
+✓ Found: Jinling Hotel → Founded: 1983
+
+Crawling category: Skyscraper hotels in Nanning ...
+
+Crawling category: Skyscraper hotels in Shanghai ...
+
+Crawling category: Skyscraper hotels in Shenzhen ...
+
+Crawling category: Skyscraper hotels in Suzhou ...
+
+Crawling category: Skyscraper hotels in Tianjin ...
+
+Crawling category: Skyscraper hotels in Wuhan ...
+
+Crawling category: Skyscraper hotels in Wuxi ...
+
+Crawling category: Skyscraper hotels in Zhengzhou ...
+
+Crawling category: Skyscraper hotels in Zhuhai ...
+
+Crawling category: Skyscraper office buildings in China by city ...
+
+Crawling category: Skyscraper office buildings in Beijing ...
+✓ Found: China World Trade Center → Founded: 1985
+
+Crawling category: Skyscraper office buildings in Chongqing ...
+
+Crawling category: Skyscraper office buildings in Guangzhou ...
+
+Crawling category: Skyscraper office buildings in Hong Kong ...
+✓ Found: AIA Central → Founded: 1997
+✓ Found: Lippo Centre (Hong Kong) → Founded: 1991
+✓ Found: World Trade Centre Hong Kong → Founded: 1990
+
+Crawling category: Skyscraper office buildings in Nanjing ...
+
+Crawling category: Skyscraper office buildings in Shanghai ...
+
+Crawling category: Skyscraper office buildings in Shenzhen ...
+✓ Found: Electronics Building → Founded: 1980
+✓ Found: Shenzhen Stock Exchange → Founded: 1992
+
+Crawling category: Skyscraper office buildings in Tianjin ...
+✓ Found: Rose Rock International Finance Center → Founded: 2011
+
+Crawling category: Skyscraper office buildings in Wuhan ...
+✓ Found: Guangdong Development Bank Building → Founded: 2010
+
+Crawling category: Skyscrapers in Beijing ...
+
+Crawling category: Skyscraper hotels in Beijing ...
+✓ Found: China World Trade Center → Founded: 1985
+
+Crawling category: Skyscraper office buildings in Beijing ...
+✓ Found: China World Trade Center → Founded: 1985
+
+Crawling category: Skyscrapers in Changsha ...
+
+Crawling category: Skyscraper hotels in Changsha ...
+
+Crawling category: Skyscrapers in Changzhou ...
+
+Crawling category: Skyscrapers in Chengdu ...
+
+Crawling category: Skyscraper hotels in Chengdu ...
+
+Crawling category: Skyscrapers in Chongqing ...
+
+Crawling category: Skyscraper hotels in Chongqing ...
+
+Crawling category: Skyscraper office buildings in Chongqing ...
+
+Crawling category: Skyscrapers in Dalian ...
+
+Crawling category: Skyscraper hotels in Dalian ...
+
+Crawling category: Skyscrapers in Guangzhou ...
+
+Crawling category: Skyscraper hotels in Guangzhou ...
+
+Crawling category: Skyscraper office buildings in Guangzhou ...
+
+Crawling category: Skyscrapers in Guiyang ...
+
+Crawling category: Skyscrapers in Haikou ...
+
+Crawling category: Skyscrapers in Hangzhou ...
+
+Crawling category: Skyscraper hotels in Hangzhou ...
+
+Crawling category: Skyscrapers in Hong Kong ...
+
+Crawling category: Skyscraper hotels in Hong Kong ...
+✓ Found: The Peninsula Hong Kong → Founded: 1924
+
+Crawling category: Skyscraper office buildings in Hong Kong ...
+✓ Found: World Trade Centre Hong Kong → Founded: 1990
+
+Crawling category: Pencil towers in Hong Kong ...
+
+Crawling category: Residential skyscrapers in Hong Kong ...
+✓ Found: Kiu Kwan Mansion → Founded: 1963
+✓ Found: The Masterpiece (Hong Kong) → Founded: 2006
+
+Crawling category: Skyscrapers in Jinan ...
+
+Crawling category: Skyscrapers in Kunming ...
+
+Crawling category: Skyscrapers in Macau ...
+✓ Found: MGM Macau → Founded: 2024
+
+Crawling category: Skyscraper hotels in Macau ...
+✓ Found: MGM Macau → Founded: 2024
+
+Crawling category: Skyscrapers in Nanjing ...
+
+Crawling category: Skyscraper hotels in Nanjing ...
+✓ Found: Jinling Hotel → Founded: 1983
+
+Crawling category: Skyscraper office buildings in Nanjing ...
+
+Crawling category: Skyscrapers in Nanning ...
+
+Crawling category: Skyscraper hotels in Nanning ...
+
+Crawling category: Skyscrapers in Qingdao ...
+
+Crawling category: Skyscrapers in Shanghai ...
+
+Crawling category: Skyscraper hotels in Shanghai ...
+
+Crawling category: Skyscraper office buildings in Shanghai ...
+
+Crawling category: Skyscrapers in Shenyang ...
+
+Crawling category: Skyscrapers in Shenzhen ...
+
+Crawling category: Skyscraper hotels in Shenzhen ...
+
+Crawling category: Skyscraper office buildings in Shenzhen ...
+✓ Found: Electronics Building → Founded: 1980
+✓ Found: Shenzhen Stock Exchange → Founded: 1992
+
+Crawling category: Skyscrapers in Suzhou ...
+
+Crawling category: Skyscraper hotels in Suzhou ...
+
+Crawling category: Skyscrapers in Tianjin ...
+
+Crawling category: Skyscraper hotels in Tianjin ...
+
+Crawling category: Skyscraper office buildings in Tianjin ...
+✓ Found: Rose Rock International Finance Center → Founded: 2011
+
+Crawling category: Skyscrapers in Wuhan ...
+
+Crawling category: Skyscraper hotels in Wuhan ...
+
+Crawling category: Skyscraper office buildings in Wuhan ...
+✓ Found: Guangdong Development Bank Building → Founded: 2010
+
+Crawling category: Skyscrapers in Wuxi ...
+
+Crawling category: Skyscraper hotels in Wuxi ...
+
+Crawling category: Skyscrapers in Xi'an ...
+
+Crawling category: Skyscrapers in Xiamen ...
+
+Crawling category: Skyscrapers in Zhengzhou ...
+
+Crawling category: Skyscraper hotels in Zhengzhou ...
+
+Crawling category: Skyscrapers in Zhuhai ...
+
+Crawling category: Skyscraper hotels in Zhuhai ...
+
+Crawling category: Skyscrapers in France by city ...
+
+Crawling category: Skyscrapers in Lyon ...
+
+Crawling category: Skyscraper office buildings in Lyon ...
+
+Crawling category: Skyscrapers in Paris ...
+✓ Found: Pullman Paris Montparnasse Hotel → Founded: 1974
+
+Crawling category: Skyscrapers in Germany by city ...
+
+Crawling category: Skyscrapers in Berlin ...
+✓ Found: Estrel Tower → Founded: 2017
+✓ Found: Die Pyramide → Founded: 2006
+✓ Found: Steglitzer Kreisel → Founded: 1840
+✓ Found: Upper West (Berlin) → Founded: 2017
+
+Crawling category: Skyscrapers in Cologne ...
+
+Crawling category: Skyscrapers in Düsseldorf ...
+✓ Found: Victoria Haus → Founded: 2001
+
+Crawling category: Skyscrapers in Essen ...
+
+Crawling category: Skyscrapers in Frankfurt ...
+✓ Found: AfE-Turm → Founded: 2007
+
+Crawling category: Skyscraper office buildings in Frankfurt ...
+✓ Found: Eurotower (Frankfurt am Main) → Founded: 1998
+✓ Found: Silberturm → Founded: 3400
+
+Crawling category: Skyscrapers in Hamburg ...
+
+Crawling category: Skyscrapers in Munich ...
+✓ Found: Old Technical Town Hall → Founded: 1919
+
+Crawling category: Skyscrapers in India by city ...
+
+Crawling category: Skyscrapers in Chennai ...
+✓ Found: Hiranandani Parks, Chennai → Founded: 2006
+
+Crawling category: Skyscraper hotels in Chennai ...
+✓ Found: The Park, Chennai → Founded: 1940
+✓ Found: Savera Hotel → Founded: 1971
+
+Crawling category: Office highrises in Chennai ...
+✓ Found: TIDEL Park → Founded: 2010
+
+Crawling category: Skyscraper office buildings in Chennai ...
+
+Crawling category: Skyscraper residential buildings in Chennai ...
+✓ Found: Hiranandani Parks, Chennai → Founded: 2006
+
+Crawling category: Skyscrapers in Kolkata ...
+
+Crawling category: Skyscraper office buildings in Kolkata ...
+
+Crawling category: Skyscrapers in Mumbai ...
+
+Crawling category: Skyscraper hotels in Mumbai ...
+✓ Found: Grand Hyatt Mumbai → Founded: 2012
+
+Crawling category: Skyscraper office buildings in Mumbai ...
+
+Crawling category: Residential skyscrapers in Mumbai ...
+✓ Found: Antilia (building) → Founded: 1895
+✓ Found: Grand Hyatt Mumbai → Founded: 2012
+
+Crawling category: Skyscrapers in Italy by city ...
+
+Crawling category: Skyscrapers in Genoa ...
+
+Crawling category: Skyscrapers in Milan ...
+✓ Found: Bosco Verticale → Founded: 2015
+
+Crawling category: Skyscraper office buildings in Milan ...
+
+Crawling category: Skyscrapers in Naples ...
+
+Crawling category: Skyscrapers in Rome ...
+
+Crawling category: Skyscrapers in Turin ...
+
+Crawling category: Skyscrapers in Japan by city ...
+
+Crawling category: Skyscrapers in Nagoya ...
+✓ Found: List of tallest buildings in Nagoya → Founded: 2026
+
+Crawling category: Skyscraper office buildings in Nagoya ...
+
+Crawling category: Skyscrapers in Osaka ...
+
+Crawling category: Skyscraper hotels in Osaka ...
+
+Crawling category: Skyscraper office buildings in Osaka ...
+
+Crawling category: Residential skyscrapers in Osaka ...
+
+Crawling category: Skyscrapers in Sapporo ...
+
+Crawling category: Skyscrapers in Tokyo ...
+
+Crawling category: Skyscrapers in Chiyoda, Tokyo ...
+
+Crawling category: Skyscrapers in Chūō, Tokyo ...
+✓ Found: Nihonbashi Mitsui Tower → Founded: 1867
+
+Crawling category: Skyscraper hotels in Tokyo ...
+✓ Found: Nihonbashi Mitsui Tower → Founded: 1867
+
+Crawling category: Skyscrapers in Minato, Tokyo ...
+✓ Found: Tokyo Midtown → Founded: 1946
+
+Crawling category: Skyscraper office buildings in Tokyo ...
+✓ Found: Nihonbashi Mitsui Tower → Founded: 1867
+
+Crawling category: Residential skyscrapers in Tokyo ...
+
+Crawling category: Skyscrapers in Shibuya ...
+
+Crawling category: Skyscrapers in Shinjuku ...
+
+Crawling category: Skyscrapers in Yokohama ...
+
+Crawling category: Skyscrapers in Kazakhstan by city ...
+
+Crawling category: Skyscrapers in Almaty ...
+
+Crawling category: Skyscrapers in Astana ...
+
+Crawling category: Skyscrapers in Malaysia by city ...
+
+Crawling category: Skyscrapers in George Town, Penang ...
+✓ Found: Boustead Tower → Founded: 2023
+✓ Found: Komtar → Founded: 1786
+✓ Found: MWE Plaza → Founded: 1994
+✓ Found: Setia V Residences → Founded: 1980
+✓ Found: Sunshine Central → Founded: 1961
+
+Crawling category: Skyscrapers in Kuala Lumpur ...
+✓ Found: MATRADE Exhibition and Convention Centre → Founded: 2007
+✓ Found: Pavilion Kuala Lumpur → Founded: 2016
+
+Crawling category: Skyscraper hotels in Kuala Lumpur ...
+✓ Found: The Federal Kuala Lumpur → Founded: 1960
+
+Crawling category: Berjaya Times Square ...
+
+Crawling category: Skyscraper office buildings in Kuala Lumpur ...
+✓ Found: Pavilion Kuala Lumpur → Founded: 2016
+
+Crawling category: Skyscrapers in Mexico by city ...
+
+Crawling category: Skyscrapers in Mexico City ...
+
+Crawling category: Skyscraper office buildings in Mexico City ...
+✓ Found: Torre Latinoamericana → Founded: 1906
+
+Crawling category: Skyscrapers in Tijuana ...
+
+Crawling category: Skyscrapers in the Netherlands by city ...
+
+Crawling category: Skyscrapers in Amsterdam ...
+✓ Found: De Nederlandsche Bank → Founded: 1998
+
+Crawling category: Skyscraper office buildings in Amsterdam ...
+
+Crawling category: Skyscrapers in Rotterdam ...
+✓ Found: Erasmus MC → Founded: 1950
+
+Crawling category: Skyscraper office buildings in Rotterdam ...
+✓ Found: Beurs-World Trade Center → Founded: 1736
+✓ Found: Delftse Poort → Founded: 2004
+
+Crawling category: Skyscrapers in The Hague ...
+✓ Found: Ministry of Justice and Security → Founded: 2024
+✓ Found: Ministry of the Interior and Kingdom Relations → Founded: 1798
+
+Crawling category: Skyscrapers in New Zealand by city ...
+
+Crawling category: Skyscrapers in Auckland ...
+
+Crawling category: Skyscrapers in Christchurch ...
+✓ Found: Clarendon Tower → Founded: 1851
+✓ Found: Crowne Plaza, Christchurch → Founded: 1983
+✓ Found: Manchester Courts → Founded: 2010
+✓ Found: Warner's Hotel → Founded: 1863
+
+Crawling category: Skyscrapers in Wellington City ...
+
+Crawling category: Skyscrapers in Nigeria by city ...
+
+Crawling category: Skyscrapers in Lagos ...
+
+Crawling category: Residential skyscrapers in Lagos ...
+
+Crawling category: Skyscraper office buildings in Lagos ...
+
+Crawling category: Skyscrapers in Pakistan by city ...
+
+Crawling category: Skyscrapers in Islamabad ...
+✓ Found: ISE Tower → Founded: 2016
+
+Crawling category: Skyscrapers in Karachi ...
+✓ Found: Ocean Mall → Founded: 2022
+
+Crawling category: Skyscrapers in Lahore ...
+
+Crawling category: Skyscrapers in Poland by city ...
+
+Crawling category: Skyscrapers in Katowice ...
+
+Crawling category: Skyscrapers in Poznań ...
+
+Crawling category: Skyscrapers in Warsaw ...
+✓ Found: Skysawa → Founded: 2019
+
+Crawling category: Skyscraper office buildings in Warsaw ...
+✓ Found: Skysawa → Founded: 2019
+✓ Found: Złote Tarasy → Founded: 2007
+
+Crawling category: Skyscrapers in Portugal by city ...
+
+Crawling category: Skyscrapers in Lisbon ...
+
+Crawling category: Skyscrapers in Saudi Arabia by city ...
+
+Crawling category: Skyscrapers in Jeddah ...
+✓ Found: Jeddah Tower → Founded: 1980
+
+Crawling category: Skyscrapers in Mecca ...
+
+Crawling category: Skyscrapers in Riyadh ...
+
+Crawling category: Skyscrapers in South Africa by city ...
+
+Crawling category: Skyscrapers in Cape Town ...
+✓ Found: Mutual Building → Founded: 1885
+
+Crawling category: Skyscrapers in Durban ...
+
+Crawling category: Skyscrapers in Johannesburg ...
+✓ Found: Carlton Hotel (Johannesburg) → Founded: 1977
+
+Crawling category: Skyscraper office buildings in Johannesburg ...
+
+Crawling category: Residential skyscrapers in Johannesburg ...
+
+Crawling category: Skyscrapers in South Korea by city ...
+
+Crawling category: Skyscrapers in Busan ...
+
+Crawling category: Residential skyscrapers in Busan ...
+
+Crawling category: Skyscrapers in Incheon ...
+
+Crawling category: Skyscrapers in Seoul ...
+
+Crawling category: Skyscraper office buildings in Seoul ...
+
+Crawling category: Residential skyscrapers in Seoul ...
+
+Crawling category: Skyscrapers in Spain by city ...
+
+Crawling category: Skyscrapers in Barcelona ...
+
+Crawling category: Skyscraper hotels in Barcelona ...
+
+Crawling category: Skyscraper office buildings in Barcelona ...
+✓ Found: Diagonal Zero Zero → Founded: 2019
+
+Crawling category: Skyscrapers in Bilbao ...
+
+Crawling category: Skyscrapers in Madrid ...
+
+Crawling category: Skyscraper office buildings in Madrid ...
+✓ Found: Torre Moeve → Founded: 2014
+
+Crawling category: Skyscrapers in Valencia ...
+
+Crawling category: Skyscrapers in Taiwan by city ...
+
+Crawling category: Skyscrapers in Hsinchu ...
+
+Crawling category: Skyscrapers in Kaohsiung ...
+
+Crawling category: Skyscraper hotels in Kaohsiung ...
+
+Crawling category: Skyscraper office buildings in Kaohsiung ...
+✓ Found: Fubon Aozihdi → Founded: 2021
+✓ Found: Shr-Hwa Financial Center → Founded: 2021
+
+Crawling category: Residential skyscrapers in Kaohsiung ...
+
+Crawling category: Skyscrapers in Keelung ...
+
+Crawling category: Skyscrapers in New Taipei ...
+
+Crawling category: Skyscraper hotels in New Taipei ...
+
+Crawling category: Skyscraper office buildings in New Taipei ...
+
+Crawling category: Residential skyscrapers in New Taipei ...
+
+Crawling category: Skyscrapers in Taichung ...
+
+Crawling category: Skyscraper hotels in Taichung ...
+
+Crawling category: Skyscraper office buildings in Taichung ...
+
+Crawling category: Residential skyscrapers in Taichung ...
+
+Crawling category: Skyscrapers in Tainan ...
+
+Crawling category: Skyscrapers in Taipei ...
+
+Crawling category: Skyscraper hotels in Taipei ...
+
+Crawling category: Skyscraper office buildings in Taipei ...
+
+Crawling category: Residential skyscrapers in Taipei ...
+
+Crawling category: Skyscrapers in Taoyuan ...
+
+Crawling category: Skyscrapers in Zhubei ...
+
+Crawling category: Skyscrapers in the United Arab Emirates by city ...
+
+Crawling category: Skyscrapers in Abu Dhabi ...
+
+Crawling category: Skyscraper hotels in Abu Dhabi ...
+
+Crawling category: Skyscraper office buildings in Abu Dhabi ...
+
+Crawling category: Residential skyscrapers in Abu Dhabi ...
+
+Crawling category: Skyscrapers in Dubai ...
+
+Crawling category: Skyscraper hotels in Dubai ...
+✓ Found: Carlton Hotels & Suites → Founded: 1977
+
+Crawling category: Burj Khalifa ...
+✓ Found: Emaar Properties → Founded: 1997
+✓ Found: Khalifa bin Zayed Al Nahyan → Founded: 2008
+✓ Found: Adrian Smith (architect) → Founded: 2006
+
+Crawling category: Skyscraper office buildings in Dubai ...
+✓ Found: Dubai World Trade Centre → Founded: 2016
+
+Crawling category: Burj Khalifa ...
+✓ Found: Emaar Properties → Founded: 1997
+✓ Found: Khalifa bin Zayed Al Nahyan → Founded: 2008
+✓ Found: Adrian Smith (architect) → Founded: 2006
+
+Crawling category: Proposed skyscrapers in Dubai ...
+
+Crawling category: Residential skyscrapers in Dubai ...
+✓ Found: Dubai Pearl → Founded: 4000
+
+Crawling category: Skyscrapers in the United Kingdom by city ...
+
+Crawling category: Skyscrapers in Birmingham, West Midlands ...
+✓ Found: Regal Tower → Founded: 2009
+
+Crawling category: Skyscrapers in Glasgow ...
+✓ Found: List of tallest buildings and structures in Glasgow → Founded: 1960
+✓ Found: Red Road Flats → Founded: 2004
+✓ Found: City Wharf → Founded: 2024
+✓ Found: Red Road Flats → Founded: 2004
+✓ Found: Savoy Centre Towers → Founded: 2009
+✓ Found: The Ard → Founded: 2023
+
+Crawling category: Skyscrapers in Leeds ...
+
+Crawling category: Skyscrapers in Liverpool ...
+
+Crawling category: Skyscrapers in London ...
+
+Crawling category: Proposed skyscrapers in London ...
+
+Crawling category: Residential skyscrapers in London ...
+✓ Found: Grenfell Tower → Founded: 2016
+
+Crawling category: Skyscraper hotels in London ...
+
+Crawling category: Skyscraper office buildings in London ...
+✓ Found: Centre Point → Founded: 1969
+
+Crawling category: Skyscrapers in the London Borough of Camden ...
+✓ Found: Centre Point → Founded: 1969
+
+Crawling category: Skyscrapers in the City of London ...
+✓ Found: 125 London Wall → Founded: 1980
+
+Crawling category: Skyscrapers in the City of Westminster ...
+
+Crawling category: Skyscrapers in the London Borough of Croydon ...
+
+Crawling category: Skyscrapers in the London Borough of Hammersmith and Fulham ...
+
+Crawling category: Skyscrapers in the London Borough of Islington ...
+
+Crawling category: Skyscrapers in the Royal Borough of Kensington and Chelsea ...
+
+Crawling category: Skyscrapers in the London Borough of Lambeth ...
+
+Crawling category: Skyscrapers in the London Borough of Southwark ...
+✓ Found: Guy's Hospital → Founded: 1721
+
+Crawling category: Skyscrapers in the London Borough of Tower Hamlets ...
+
+Crawling category: Skyscrapers in the London Borough of Wandsworth ...
+
+Crawling category: Skyscrapers in Manchester ...
+✓ Found: AXIS, Manchester → Founded: 2010
+✓ Found: Intercontinental Tower, Manchester → Founded: 2005
+
+Crawling category: Skyscrapers in Sheffield ...
+✓ Found: Kings Tower, Sheffield → Founded: 1296
+
+Crawling category: Skyscrapers in the United States by populated place ...
+
+Crawling category: Skyscraper hotels in the United States by populated place ...
+
+Crawling category: Skyscraper hotels in Albuquerque, New Mexico ...
+
+Crawling category: Skyscraper hotels in Atlanta ...
+✓ Found: Candler Building (Atlanta) → Founded: 1904
+
+Crawling category: Skyscraper hotels in Atlantic City, New Jersey ...
+✓ Found: Resorts Casino Hotel → Founded: 1890
+✓ Found: Sands Atlantic City → Founded: 1993
+
+Crawling category: Skyscraper hotels in Austin, Texas ...
+
+Crawling category: Skyscraper hotels in Baltimore ...
+✓ Found: B&O Railroad Headquarters Building → Founded: 1906
+
+Crawling category: Skyscraper hotels in Birmingham, Alabama ...
+
+Crawling category: Skyscraper hotels in Boston ...
+
+Crawling category: Skyscraper hotels in Charlotte, North Carolina ...
+
+Crawling category: Skyscraper hotels in Chicago ...
+✓ Found: AMA Plaza → Founded: 1880
+✓ Found: London Guarantee Building → Founded: 1960
+✓ Found: Waldorf Astoria Chicago → Founded: 2011
+✓ Found: Water Tower Place → Founded: 1980
+
+Crawling category: Skyscraper hotels in Cleveland ...
+✓ Found: Hotel Cleveland → Founded: 1965
+
+Crawling category: Skyscraper hotels in Dallas ...
+✓ Found: Adolphus Hotel → Founded: 1912
+
+Crawling category: Skyscraper hotels in Denver ...
+
+Crawling category: Skyscraper hotels in Detroit ...
+✓ Found: Detroit Masonic Temple → Founded: 2005
+✓ Found: Fort Pontchartrain a Wyndham Hotel → Founded: 1955
+
+Crawling category: Skyscraper hotels in Houston ...
+✓ Found: JW Marriott Downtown Houston → Founded: 1907
+
+Crawling category: Skyscraper hotels in Indianapolis ...
+
+Crawling category: Skyscraper hotels in the Las Vegas Valley ...
+✓ Found: Fontainebleau Las Vegas → Founded: 2005
+
+Crawling category: Skyscraper hotels in Las Vegas ...
+✓ Found: The Strat → Founded: 1997
+
+Crawling category: Skyscraper hotels in Paradise, Nevada ...
+✓ Found: Planet Hollywood Las Vegas → Founded: 2009
+✓ Found: Caesars Palace → Founded: 2011
+✓ Found: Planet Hollywood Las Vegas → Founded: 2009
+✓ Found: Sands Hotel and Casino → Founded: 1952
+✓ Found: Vdara → Founded: 2008
+✓ Found: The Venetian Las Vegas → Founded: 1989
+
+Crawling category: Hard Rock Hotel and Casino (Las Vegas) ...
+
+Crawling category: Albums recorded at the Hard Rock Hotel and Casino (Las Vegas) ...
+
+Crawling category: Palms Casino Resort ...
+✓ Found: 2007 MTV Video Music Awards → Founded: 2007
+✓ Found: Steven Cyr → Founded: 1983
+
+Crawling category: Skyscraper hotels in Winchester, Nevada ...
+✓ Found: Fontainebleau Las Vegas → Founded: 2005
+✓ Found: Landmark (hotel and casino) → Founded: 1969
+
+Crawling category: Skyscraper hotels in Los Angeles ...
+✓ Found: United Artists Theatre (Los Angeles) → Founded: 2014
+
+Crawling category: Skyscraper hotels in Memphis, Tennessee ...
+
+Crawling category: Skyscraper hotels in Miami ...
+
+Crawling category: Skyscraper hotels in Miami Beach, Florida ...
+
+Crawling category: Skyscraper hotels in Milwaukee ...
+
+Crawling category: Skyscraper hotels in Minneapolis ...
+
+Crawling category: Skyscraper hotels in New Orleans ...
+
+Crawling category: Skyscraper hotels in New York City ...
+
+Crawling category: Skyscraper hotels in Manhattan ...
+✓ Found: 5 Beekman Street → Founded: 2010
+✓ Found: American Radiator Building → Founded: 1998
+✓ Found: The Benjamin Royal Sonesta New York → Founded: 2001
+✓ Found: Hotel Pennsylvania → Founded: 1916
+✓ Found: Millennium Times Square New York → Founded: 1989
+✓ Found: W New York Downtown Hotel and Residences → Founded: 2010
+✓ Found: Waldorf Astoria New York → Founded: 1952
+
+Crawling category: Waldorf Astoria New York ...
+✓ Found: Waldorf Astoria New York → Founded: 1952
+✓ Found: Alfred E. Smith Memorial Foundation Dinner → Founded: 1945
+✓ Found: April in Paris Ball → Founded: 1952
+✓ Found: William Waldorf Astor → Founded: 1911
+✓ Found: George Boldt → Founded: 1922
+✓ Found: Sam Choy → Founded: 2004
+✓ Found: Le Club → Founded: 1960
+✓ Found: International Debutante Ball → Founded: 1954
+✓ Found: Claude Philippe → Founded: 1952
+✓ Found: Cole Porter → Founded: 1919
+✓ Found: Residence of the United States ambassador to the United Nations → Founded: 1947
+✓ Found: Louis Sherry → Founded: 1892
+✓ Found: Waldorf Statement → Founded: 1947
+✓ Found: Waldorf-Astoria (1893–1929) → Founded: 1811
+✓ Found: Waldorf-Astoria Cigar Company → Founded: 1906
+✓ Found: Waldorf-Astoria Orchestra → Founded: 1890
+
+Crawling category: Skyscraper hotels in Oklahoma City ...
+
+Crawling category: Skyscraper hotels in Philadelphia ...
+✓ Found: PSFS Building → Founded: 1934
+✓ Found: Ritz-Carlton Philadelphia → Founded: 1811
+
+Crawling category: Skyscraper hotels in Phoenix, Arizona ...
+
+Crawling category: Skyscraper hotels in Pittsburgh ...
+✓ Found: Salvation Army Building (Pittsburgh, Pennsylvania) → Founded: 1921
+
+Crawling category: Skyscraper hotels in Portland, Oregon ...
+
+Crawling category: Skyscraper hotels in Raleigh, North Carolina ...
+
+Crawling category: Skyscraper hotels in San Antonio ...
+
+Crawling category: Skyscraper hotels in San Diego ...
+
+Crawling category: Skyscraper hotels in San Francisco ...
+
+Crawling category: Skyscraper hotels in Seattle ...
+✓ Found: Washington Athletic Club → Founded: 1930
+
+Crawling category: Skyscraper hotels in Tampa, Florida ...
+
+Crawling category: Skyscraper hotels in Washington, D.C. ...
+✓ Found: Army and Navy Club (Washington, D.C.) → Founded: 1885
+✓ Found: Washington Marriott Marquis → Founded: 2016
+✓ Found: Mayflower Hotel → Founded: 1931
+✓ Found: Old Post Office (Washington, D.C.) → Founded: 1983
+
+Crawling category: Skyscraper office buildings in the United States by populated place ...
+
+Crawling category: Skyscraper office buildings in Albuquerque, New Mexico ...
+✓ Found: Simms Building → Founded: 1951
+
+Crawling category: Skyscraper office buildings in Amarillo ...
+
+Crawling category: Skyscraper office buildings in Atlanta ...
+✓ Found: Hurt Building → Founded: 1895
+
+Crawling category: Skyscraper office buildings in Austin, Texas ...
+
+Crawling category: Skyscraper office buildings in Baltimore ...
+✓ Found: 100 Light Street → Founded: 1896
+✓ Found: B&O Railroad Headquarters Building → Founded: 1906
+✓ Found: Fidelity Building (Baltimore) → Founded: 1892
+✓ Found: Harborplace → Founded: 1979
+
+Crawling category: Skyscraper office buildings in Birmingham, Alabama ...
+
+Crawling category: Skyscraper office buildings in Boise, Idaho ...
+✓ Found: U.S. Bank Building (Boise) → Founded: 1867
+
+Crawling category: Skyscraper office buildings in Boston ...
+✓ Found: 60 State Street → Founded: 1713
+✓ Found: 500 Boylston Street → Founded: 2005
+✓ Found: International Trust Company Building → Founded: 1879
+
+Crawling category: Skyscraper office buildings in Buffalo, New York ...
+✓ Found: Ellicott Square Building → Founded: 1896
+
+Crawling category: Skyscraper office buildings in Charlotte, North Carolina ...
+
+Crawling category: Skyscraper office buildings in Chicago ...
+✓ Found: AMA Plaza → Founded: 1880
+✓ Found: Boyce Building → Founded: 1882
+✓ Found: Chicago Board of Trade Building → Founded: 1865
+✓ Found: Kluczynski Federal Building → Founded: 2009
+✓ Found: Monadnock Building → Founded: 1897
+✓ Found: First United Methodist Church of Chicago → Founded: 1831
+✓ Found: Tribune Tower → Founded: 1913
+✓ Found: Water Tower Place → Founded: 1980
+
+Crawling category: Skyscraper office buildings in Cincinnati ...
+✓ Found: Carew Tower → Founded: 1877
+✓ Found: Fourth and Vine Tower → Founded: 2018
+
+Crawling category: Skyscraper office buildings in Cleveland ...
+✓ Found: Eaton Center (Cleveland) → Founded: 1928
+✓ Found: Halle Brothers Co. → Founded: 1891
+✓ Found: Halle Building → Founded: 2017
+✓ Found: IMG Center → Founded: 1997
+✓ Found: North Point Office Building and Tower → Founded: 1979
+✓ Found: Oswald Tower (building) → Founded: 1903
+✓ Found: Sherwin-Williams Headquarters → Founded: 1866
+✓ Found: U.S. Bank Centre (Cleveland) → Founded: 1350
+
+Crawling category: Skyscraper office buildings in Columbus, Ohio ...
+✓ Found: The Towers (Ohio State) → Founded: 1975
+
+Crawling category: Skyscraper office buildings in Dallas ...
+
+Crawling category: Skyscraper office buildings in Dayton, Ohio ...
+
+Crawling category: Skyscraper office buildings in Denver ...
+
+Crawling category: Skyscraper office buildings in Des Moines, Iowa ...
+✓ Found: 801 Grand → Founded: 2022
+✓ Found: Iowa State Capitol → Founded: 1871
+
+Crawling category: Skyscraper office buildings in Detroit ...
+✓ Found: Detroit Masonic Temple → Founded: 2005
+✓ Found: Guardian Building → Founded: 1890
+✓ Found: Hammond Building → Founded: 1886
+✓ Found: Maccabees Building → Founded: 1959
+
+Crawling category: Skyscraper office buildings in Fort Worth, Texas ...
+
+Crawling category: Skyscraper office buildings in Houston ...
+✓ Found: Arena Place → Founded: 1986
+✓ Found: First City Tower → Founded: 1981
+✓ Found: Great Southwest Building → Founded: 1927
+✓ Found: Greenway Plaza → Founded: 2006
+✓ Found: Houston Main Building → Founded: 1940
+
+Crawling category: Skyscraper office buildings in Indianapolis ...
+✓ Found: Indiana Statehouse → Founded: 1832
+
+Crawling category: Skyscraper office buildings in Jackson, Mississippi ...
+
+Crawling category: Skyscraper office buildings in Jacksonville, Florida ...
+✓ Found: 1 Independent Square (Jacksonville) → Founded: 1954
+✓ Found: 121 Atlantic Place → Founded: 1903
+✓ Found: Riverplace Tower → Founded: 2002
+✓ Found: Schultz Building → Founded: 1903
+
+Crawling category: Skyscraper office buildings in Jersey City, New Jersey ...
+✓ Found: 26 Journal Square → Founded: 1928
+
+Crawling category: Skyscraper office buildings in Kansas City, Missouri ...
+✓ Found: 925 Grand → Founded: 1921
+✓ Found: Oak Tower → Founded: 2000
+
+Crawling category: Skyscraper office buildings in Lexington, Kentucky ...
+
+Crawling category: Skyscraper office buildings in Little Rock, Arkansas ...
+✓ Found: Simmons Tower → Founded: 1991
+
+Crawling category: Skyscraper office buildings in Los Angeles ...
+✓ Found: 10 Universal City Plaza → Founded: 2004
+✓ Found: One Wilshire → Founded: 2001
+✓ Found: Subway Terminal Building → Founded: 1908
+
+Crawling category: Skyscraper office buildings in Louisville, Kentucky ...
+✓ Found: Starks Building → Founded: 1914
+
+Crawling category: Skyscraper office buildings in Memphis, Tennessee ...
+✓ Found: Lincoln American Tower → Founded: 1903
+✓ Found: Sterick Building → Founded: 1955
+
+Crawling category: Skyscraper office buildings in Metairie, Louisiana ...
+✓ Found: The Galleria (Metairie, Louisiana) → Founded: 2025
+
+Crawling category: Skyscraper office buildings in Miami ...
+✓ Found: Miami-Dade County Courthouse → Founded: 1890
+
+Crawling category: Skyscraper office buildings in Midland, Texas ...
+
+Crawling category: Skyscraper office buildings in Milwaukee ...
+✓ Found: Wisconsin Bell → Founded: 1882
+
+Crawling category: Skyscraper office buildings in Minneapolis ...
+✓ Found: Lumen Technologies Building → Founded: 1920
+✓ Found: Marquette Plaza → Founded: 2011
+
+Crawling category: Skyscraper office buildings in Mobile, Alabama ...
+
+Crawling category: Skyscraper office buildings in Nashville, Tennessee ...
+✓ Found: 333 Commerce → Founded: 1995
+
+Crawling category: Skyscraper office buildings in New Orleans ...
+✓ Found: Hancock Whitney → Founded: 1899
+
+Crawling category: Skyscraper office buildings in New York City ...
+
+Crawling category: Skyscraper office buildings in Manhattan ...
+✓ Found: One United Nations Plaza → Founded: 1946
+✓ Found: 1 Wall Street → Founded: 1928
+✓ Found: 4 World Trade Center → Founded: 1960
+✓ Found: 14 Wall Street → Founded: 1903
+✓ Found: 26 Broadway → Founded: 1786
+✓ Found: 28 Liberty Street → Founded: 1955
+✓ Found: 32 Old Slip → Founded: 1986
+✓ Found: 40 Wall Street → Founded: 1799
+✓ Found: 48 Wall Street → Founded: 1784
+✓ Found: 70 Pine Street → Founded: 1941
+✓ Found: 90 West Street → Founded: 1900
+✓ Found: 140 Broadway → Founded: 1961
+✓ Found: 195 Broadway → Founded: 1916
+✓ Found: 229 West 43rd Street → Founded: 1851
+✓ Found: 240 East 38th Street → Founded: 2010
+✓ Found: 330 West 42nd Street → Founded: 1939
+✓ Found: 425 Park Avenue → Founded: 2000
+✓ Found: 452 Fifth Avenue → Founded: 1970
+✓ Found: 550 Madison Avenue → Founded: 1885
+✓ Found: 590 Madison Avenue → Founded: 2020
+✓ Found: 1211 Avenue of the Americas → Founded: 1980
+✓ Found: American Radiator Building → Founded: 1998
+✓ Found: American Surety Building → Founded: 1881
+✓ Found: Bank of America Tower (Manhattan) → Founded: 2007
+✓ Found: Barclay–Vesey Building → Founded: 1812
+✓ Found: Bloomingdale's flagship store → Founded: 1861
+✓ Found: Bowling Green Offices Building → Founded: 1895
+✓ Found: Chrysler Building → Founded: 1811
+✓ Found: Citigroup Center → Founded: 1812
+✓ Found: Continental Bank Building → Founded: 1932
+✓ Found: Cunard Building (New York City) → Founded: 1846
+✓ Found: Daily News Building → Founded: 1919
+✓ Found: Deutsche Bank Building → Founded: 1916
+✓ Found: Empire State Building → Founded: 2024
+✓ Found: Equitable Building (Manhattan) → Founded: 1859
+✓ Found: Equitable Life Building (Manhattan) → Founded: 1859
+✓ Found: Fred F. French Building → Founded: 1910
+✓ Found: Fuller Building → Founded: 1882
+✓ Found: Gillender Building → Founded: 1902
+✓ Found: Home Insurance Plaza → Founded: 1966
+✓ Found: International Building (Rockefeller Center) → Founded: 1933
+✓ Found: Manhattan Municipal Building → Founded: 1918
+✓ Found: New York Times Building (41 Park Row) → Founded: 1851
+✓ Found: The New York Times Building → Founded: 1851
+✓ Found: New York Tribune Building → Founded: 1841
+✓ Found: New York World Building → Founded: 1860
+✓ Found: Olympic Tower → Founded: 1970
+✓ Found: Saks Fifth Avenue flagship store → Founded: 1887
+✓ Found: Singer Building → Founded: 1851
+✓ Found: Socony-Mobil Building → Founded: 1966
+✓ Found: Western Union Telegraph Building → Founded: 1851
+✓ Found: Woolworth Building → Founded: 1920
+✓ Found: World Trade Center (1973–2001) → Founded: 2001
+✓ Found: World Trade Center (2001–present) → Founded: 2002
+
+Crawling category: Empire State Building ...
+✓ Found: Jack Brod → Founded: 1931
+✓ Found: Al Smith → Founded: 1920
+
+Crawling category: Empire State Building in fiction ...
+✓ Found: James and the Giant Peach → Founded: 2011
+✓ Found: King Kong (1933 film) → Founded: 1933
+✓ Found: Sleepless in Seattle → Founded: 1993
+
+Crawling category: Rockefeller Center ...
+✓ Found: 608 Fifth Avenue → Founded: 1947
+✓ Found: Construction of Rockefeller Center → Founded: 1801
+✓ Found: Allen Dulles → Founded: 1939
+✓ Found: Elgin Botanic Garden → Founded: 1801
+✓ Found: FAO Schwarz → Founded: 1862
+✓ Found: Wallace Harrison → Founded: 1931
+✓ Found: Ivy Lee → Founded: 1920
+✓ Found: Librairie de France → Founded: 1928
+✓ Found: Rainbow Room → Founded: 1942
+✓ Found: David Rockefeller → Founded: 1936
+✓ Found: John D. Rockefeller Jr. → Founded: 1897
+✓ Found: Nelson Rockefeller → Founded: 1954
+✓ Found: Jerry Speyer → Founded: 1962
+
+Crawling category: Radio City Music Hall ...
+✓ Found: Christmas Spectacular Starring the Radio City Rockettes → Founded: 1994
+✓ Found: Radio City Music Hall of the Air → Founded: 1945
+✓ Found: The Rockettes → Founded: 1925
+✓ Found: Showpeople's Committee to Save Radio City Music Hall → Founded: 1978
+✓ Found: Tony Awards → Founded: 2014
+
+Crawling category: Albums recorded at Radio City Music Hall ...
+
+Crawling category: The Rockettes ...
+✓ Found: The Rockettes → Founded: 1925
+✓ Found: Jennifer Jones (Rockette) → Founded: 1982
+✓ Found: Margaret E. Lynn → Founded: 1950
+✓ Found: Jane Sherman → Founded: 1915
+✓ Found: Autumn Withers → Founded: 2017
+
+Crawling category: World Trade Center ...
+✓ Found: World Trade Center (1973–2001) → Founded: 2001
+✓ Found: World Trade Center (2001–present) → Founded: 2002
+✓ Found: World Trade Center site → Founded: 2001
+✓ Found: Daniel Libeskind → Founded: 1989
+✓ Found: 9/11 Tribute Museum → Founded: 2006
+✓ Found: World Trade Center site → Founded: 2001
+✓ Found: Construction of the World Trade Center → Founded: 1949
+✓ Found: World Trade Center cross → Founded: 2001
+✓ Found: Hudson River Park → Founded: 1998
+✓ Found: National September 11 Memorial & Museum → Founded: 1940
+✓ Found: Radio Row → Founded: 1921
+✓ Found: Rescue and recovery effort after the September 11 attacks on the World Trade Center → Founded: 2002
+✓ Found: David Rockefeller → Founded: 1936
+✓ Found: Nelson Rockefeller → Founded: 1954
+✓ Found: St. Nicholas Greek Orthodox Church (Manhattan) → Founded: 2022
+✓ Found: September 11 attacks → Founded: 2023
+✓ Found: Silverstein Properties → Founded: 1957
+✓ Found: Larry Silverstein → Founded: 1966
+✓ Found: Westfield World Trade Center → Founded: 2026
+✓ Found: Windows on the World → Founded: 2005
+✓ Found: World Trade Center controlled demolition conspiracy theories → Founded: 2009
+✓ Found: World Trade Center Plaza Sculpture → Founded: 1975
+
+Crawling category: American Airlines Flight 11 ...
+
+Crawling category: American Airlines Flight 11 hijackers ...
+✓ Found: Mohamed Atta → Founded: 2000
+
+Crawling category: Mohamed Atta ...
+✓ Found: Mohamed Atta → Founded: 2000
+✓ Found: Hamburg cell → Founded: 2002
+✓ Found: Huffman Aviation → Founded: 1972
+
+Crawling category: American Airlines Flight 11 victims ...
+✓ Found: Alberto Domínguez (cyclist) → Founded: 2001
+✓ Found: Daniel Lewin → Founded: 1970
+✓ Found: Betty Ong → Founded: 2013
+
+Crawling category: Artworks in the World Trade Center ...
+✓ Found: The Sphere → Founded: 1967
+✓ Found: World Trade Center Plaza Sculpture → Founded: 1975
+
+Crawling category: Cantor Fitzgerald ...
+✓ Found: Cantor Fitzgerald → Founded: 1945
+
+Crawling category: Cantor Fitzgerald people ...
+✓ Found: B. Gerald Cantor → Founded: 1995
+✓ Found: Kent Karosen → Founded: 2001
+✓ Found: Howard Lutnick → Founded: 2007
+
+Crawling category: World Trade Center in fiction ...
+
+Crawling category: Works about the September 11 attacks ...
+✓ Found: TimeRiders → Founded: 2001
+
+Crawling category: Books about the September 11 attacks ...
+✓ Found: American Ground → Founded: 2002
+
+Crawling category: Novels about the September 11 attacks ...
+✓ Found: The Harbinger (novel) → Founded: 2013
+
+Crawling category: Films based on the September 11 attacks ...
+✓ Found: 11′09″01 September 11 → Founded: 1945
+✓ Found: I, Pet Goat II → Founded: 2012
+✓ Found: The Path to 9/11 → Founded: 2007
+✓ Found: Tere Bin Laden → Founded: 2010
+
+Crawling category: Documentary films about the September 11 attacks ...
+✓ Found: 9/11: Press for Truth → Founded: 2005
+✓ Found: 9/10: The Final Hours → Founded: 2001
+✓ Found: Fahrenheit 9/11 → Founded: 2004
+✓ Found: Project Rebirth → Founded: 2011
+
+Crawling category: Images about the September 11 attacks ...
+
+Crawling category: Music about the September 11 attacks ...
+✓ Found: When No Birds Sang → Founded: 2023
+✓ Found: Where Is the Love? → Founded: 2008
+
+Crawling category: Charity singles following the September 11 attacks ...
+
+Crawling category: Musicals about the September 11 attacks ...
+
+Crawling category: Photographs from the September 11 attacks ...
+
+Crawling category: Plays about the September 11 attacks ...
+
+Crawling category: Musicals about the September 11 attacks ...
+
+Crawling category: Works about United Airlines Flight 93 ...
+
+Crawling category: September 11 attacks ...
+✓ Found: September 11 attacks → Founded: 2023
+✓ Found: Aftermath of the September 11 attacks → Founded: 2001
+✓ Found: List of material published by WikiLeaks → Founded: 1689
+✓ Found: Alleged Saudi role in the September 11 attacks → Founded: 2001
+✓ Found: Barksdale Air Force Base → Founded: 1932
+✓ Found: Bin Laden Issue Station → Founded: 1980
+✓ Found: Cantor Fitzgerald → Founded: 1945
+✓ Found: Emma E. Booker Elementary School → Founded: 1917
+✓ Found: Firehouse, Engine Company 10 and Ladder Company 10 → Founded: 1865
+✓ Found: Huffman Aviation → Founded: 1972
+✓ Found: Offutt Air Force Base → Founded: 1947
+✓ Found: Planning of the September 11 attacks → Founded: 1989
+✓ Found: Precarious Life → Founded: 2012
+✓ Found: Reactions to the September 11 attacks → Founded: 2003
+✓ Found: Responsibility for the September 11 attacks → Founded: 1999
+✓ Found: U.S. military response during the September 11 attacks → Founded: 2315
+
+Crawling category: 9/11 Commission ...
+✓ Found: 9/11 Commission → Founded: 2002
+✓ Found: Criticism of the 9/11 Commission → Founded: 2016
+✓ Found: Thomas Kean → Founded: 1990
+✓ Found: 9/11 Commission Report → Founded: 2002
+
+Crawling category: Aftermath of the September 11 attacks ...
+✓ Found: Survivor registry → Founded: 1948
+✓ Found: 9-12 Project → Founded: 2009
+✓ Found: 2004 Osama bin Laden video → Founded: 1989
+✓ Found: Clear Channel memorandum → Founded: 2001
+✓ Found: September 11th Victim Compensation Fund → Founded: 4010
+✓ Found: The Concert for New York City → Founded: 2008
+✓ Found: 9/11 conspiracy theories → Founded: 1980
+✓ Found: Dove World Outreach Center Quran-burning controversy → Founded: 1983
+✓ Found: Effects of the September 11 attacks on Chinatown, New York City → Founded: 1891
+✓ Found: Park51 → Founded: 2001
+✓ Found: Disappearance of Michele Anne Harris → Founded: 2012
+✓ Found: Health effects arising from the September 11 attacks → Founded: 2001
+✓ Found: James Zadroga 9/11 Health and Compensation Act → Founded: 2020
+✓ Found: Jérôme Lohez 9/11 Scholarship Foundation → Founded: 2002
+✓ Found: Memorials and services for the September 11 attacks → Founded: 2002
+✓ Found: Moment of Silence (poem) → Founded: 2002
+✓ Found: New York Rescue Workers Detoxification Project → Founded: 2003
+✓ Found: Park51 → Founded: 2001
+✓ Found: Disappearance of Sneha Anne Philip → Founded: 2004
+✓ Found: Project Rebirth → Founded: 2011
+✓ Found: September 11 National Day of Service → Founded: 2009
+✓ Found: September 11 Photo Project → Founded: 2001
+✓ Found: Timeline for September following the September 11 attacks → Founded: 5000
+✓ Found: Transportation Security Administration → Founded: 2025
+✓ Found: 9/11 truth movement → Founded: 2006
+✓ Found: Tuesday's Children → Founded: 2001
+✓ Found: War in Afghanistan (2001–2021) → Founded: 2021
+✓ Found: War on terror → Founded: 2001
+✓ Found: Windows of Hope Family Relief Fund → Founded: 2001
+✓ Found: World Trade Center Health Program → Founded: 2010
+
+Crawling category: Impact of the September 11 attacks on cinema ...
+✓ Found: Armageddon (1998 film) → Founded: 1998
+✓ Found: Die Another Day → Founded: 2006
+✓ Found: Martha's Vineyard African American Film Festival → Founded: 2002
+✓ Found: Spider-Man (2002 film) → Founded: 1975
+✓ Found: Tribeca Festival → Founded: 2002
+✓ Found: True Lies → Founded: 1994
+
+Crawling category: Films based on the September 11 attacks ...
+✓ Found: Tere Bin Laden → Founded: 2010
+
+Crawling category: Documentary films about the September 11 attacks ...
+✓ Found: 9/11: Press for Truth → Founded: 2005
+✓ Found: 9/10: The Final Hours → Founded: 2001
+✓ Found: Fahrenheit 9/11 → Founded: 2004
+✓ Found: Project Rebirth → Founded: 2011
+
+Crawling category: Films postponed due to the September 11 attacks ...
+
+Crawling category: 9/11 conspiracy theories ...
+✓ Found: 9/11 conspiracy theories → Founded: 1980
+✓ Found: 9/11 conspiracy theories → Founded: 1980
+✓ Found: 9/11 truth movement → Founded: 2006
+✓ Found: 9/11 truth movement → Founded: 2006
+✓ Found: 9/11 conspiracy theories → Founded: 1980
+✓ Found: Saddam Hussein and al-Qaeda link allegations → Founded: 2003
+✓ Found: 9/11 truth movement → Founded: 2006
+✓ Found: World Trade Center controlled demolition conspiracy theories → Founded: 2009
+
+Crawling category: Saddam Hussein and al-Qaeda link allegations ...
+✓ Found: Saddam Hussein and al-Qaeda link allegations → Founded: 2003
+✓ Found: Iraq War and the war on terror → Founded: 2003
+✓ Found: Timeline of Saddam Hussein and al-Qaeda link allegations → Founded: 1993
+✓ Found: 2001 anthrax attacks → Founded: 2002
+✓ Found: Habbush letter → Founded: 2008
+✓ Found: Stephen F. Hayes → Founded: 2016
+
+Crawling category: 9/11 conspiracy theorists ...
+✓ Found: Hassan Abbasi → Founded: 2011
+✓ Found: Mahmoud Ahmadinejad → Founded: 2005
+✓ Found: American Free Press → Founded: 1960
+✓ Found: Architects & Engineers for 9/11 Truth → Founded: 2006
+✓ Found: Ed Asner → Founded: 1987
+✓ Found: B.o.B → Founded: 2006
+✓ Found: Amiri Baraka → Founded: 1958
+✓ Found: Brace Belden → Founded: 2019
+✓ Found: Richard Bergeron → Founded: 2014
+✓ Found: Christine Boutin → Founded: 1998
+✓ Found: Robert M. Bowman → Founded: 1983
+✓ Found: Eddie Bravo → Founded: 1970
+✓ Found: Mathias Bröckers → Founded: 2006
+✓ Found: Giulietto Chiesa → Founded: 1990
+✓ Found: Michel Chossudovsky → Founded: 2001
+✓ Found: Milton William Cooper → Founded: 2000
+✓ Found: Jerome Corsi → Founded: 2020
+✓ Found: David Duke → Founded: 1976
+✓ Found: James Fetzer → Founded: 2005
+✓ Found: Yukihisa Fujita → Founded: 1979
+✓ Found: Hutton Gibson → Founded: 1968
+✓ Found: Mike Gravel → Founded: 1930
+✓ Found: Dick Gregory → Founded: 1985
+✓ Found: David Ray Griffin → Founded: 1973
+✓ Found: G. Edward Griffin → Founded: 1964
+✓ Found: Christoph Hörstel → Founded: 2017
+✓ Found: David Icke → Founded: 1998
+✓ Found: Alex Jones → Founded: 2016
+✓ Found: Steven E. Jones → Founded: 2006
+✓ Found: Nicolai Lilin → Founded: 2013
+✓ Found: Horst Mahler → Founded: 1964
+✓ Found: MV-media → Founded: 2022
+✓ Found: Zakir Naik → Founded: 2006
+✓ Found: Javed Nasir → Founded: 1992
+✓ Found: Daniel Orr → Founded: 1961
+✓ Found: Ryu Ota → Founded: 1957
+✓ Found: Michael Peroutka → Founded: 2004
+✓ Found: Steve Pieczenik → Founded: 1943
+✓ Found: Michael Ruppert → Founded: 2004
+✓ Found: Malik Zulu Shabazz → Founded: 2013
+✓ Found: Alain Soral → Founded: 1992
+✓ Found: Albert Stubblebine → Founded: 2009
+✓ Found: Webster Tarpley → Founded: 2006
+✓ Found: Hunter S. Thompson → Founded: 1952
+✓ Found: Jesse Ventura → Founded: 2017
+✓ Found: Voltaire Network → Founded: 1994
+✓ Found: United States Holocaust Memorial Museum shooting → Founded: 2009
+✓ Found: Jimmy Walter → Founded: 1991
+✓ Found: 2020 Nashville bombing → Founded: 2011
+✓ Found: Richard Williamson (bishop) → Founded: 1970
+✓ Found: L. Lin Wood → Founded: 2021
+✓ Found: Barrie Zwicker → Founded: 1970
+
+Crawling category: Crimes related to the September 11 attacks ...
+✓ Found: Chilean mail bombs case → Founded: 2002
+
+Crawling category: United States Department of Homeland Security ...
+✓ Found: Epstein files → Founded: 2026
+✓ Found: United States Department of Homeland Security → Founded: 2003
+✓ Found: 2019–2021 Department of Homeland Security appointment disputes → Founded: 1375
+✓ Found: United States Border Patrol → Founded: 1924
+✓ Found: Center for Domestic Preparedness → Founded: 1951
+✓ Found: Children in immigration detention in the United States → Founded: 2015
+✓ Found: Computer-Assisted Passenger Prescreening System → Founded: 4490
+✓ Found: Critical Foreign Dependencies Initiative → Founded: 2008
+✓ Found: Critical infrastructure → Founded: 2013
+✓ Found: United States Department of Homeland Security → Founded: 2003
+✓ Found: Cyber Safety Review Board → Founded: 2022
+✓ Found: Department of Homeland Security Outstanding Unit Award → Founded: 2021
+✓ Found: Department of Homeland Security v. Thuraissigiam → Founded: 1789
+✓ Found: Homeland Security Distinguished Service Medal → Founded: 2003
+✓ Found: Domestic Nuclear Detection Office → Founded: 2005
+✓ Found: National Urban Security Technology Laboratory → Founded: 1997
+✓ Found: Federal Law Enforcement Training Centers → Founded: 1975
+✓ Found: History of homeland security in the United States → Founded: 1826
+✓ Found: Homeland Security Act of 2002 → Founded: 2002
+✓ Found: Homeland Security Advisory System → Founded: 2004
+✓ Found: Homeland Security Centers of Excellence → Founded: 2002
+✓ Found: Homeland Security Grant Program → Founded: 2003
+✓ Found: Homeland Security Presidential Directive 7 → Founded: 2003
+✓ Found: HSEEP → Founded: 2002
+✓ Found: INSPASS → Founded: 1993
+✓ Found: Joint Terrorism Task Force → Founded: 1980
+✓ Found: Laboratory Response Network → Founded: 1999
+✓ Found: Menlo Report → Founded: 2012
+✓ Found: Migrant detentions under the first Trump administration → Founded: 2000
+✓ Found: MIPT Terrorism Knowledge Base → Founded: 1946
+✓ Found: Mount Weather Emergency Operations Center → Founded: 1979
+✓ Found: National Biodefense Analysis and Countermeasures Center → Founded: 2006
+✓ Found: National Communications System → Founded: 1963
+✓ Found: National Cybersecurity Center → Founded: 2016
+✓ Found: National Disaster and Emergency Management University → Founded: 1997
+✓ Found: National Emergency Training Center → Founded: 1973
+✓ Found: National Flood Insurance Program → Founded: 1975
+✓ Found: National Response Plan → Founded: 1968
+✓ Found: National Special Security Event → Founded: 1998
+✓ Found: National Urban Security Technology Laboratory → Founded: 1997
+✓ Found: Nebraska Avenue Complex → Founded: 1998
+✓ Found: NIEMOpen → Founded: 2022
+✓ Found: Nonprofit Security Grant Program → Founded: 2024
+✓ Found: Outstanding American by Choice → Founded: 2006
+✓ Found: Plum Island Animal Disease Center → Founded: 2004
+✓ Found: Protecting American Communities Task Force → Founded: 2020
+✓ Found: Sensitive security information → Founded: 2002
+✓ Found: Shadow Wolves → Founded: 1974
+✓ Found: Travel Promotion Act of 2009 → Founded: 2020
+✓ Found: Trump administration family separation policy → Founded: 2018
+✓ Found: United States Armed Forces → Founded: 1812
+✓ Found: United States oil blockade during Operation Southern Spear → Founded: 2022
+✓ Found: U.S. Commission on National Security/21st Century → Founded: 2002
+
+Crawling category: United States Department of Homeland Security agencies ...
+✓ Found: Center for Prevention Programs and Partnerships → Founded: 2021
+✓ Found: Command, Control and Interoperability Division → Founded: 2009
+✓ Found: United States Customs and Border Protection → Founded: 2003
+✓ Found: Cybersecurity and Infrastructure Security Agency → Founded: 2019
+✓ Found: National Cyber Security Division → Founded: 2003
+✓ Found: Disinformation Governance Board → Founded: 2022
+✓ Found: Federal Emergency Management Agency → Founded: 1978
+✓ Found: United States Federal Protective Service → Founded: 2004
+✓ Found: Department of Homeland Security Office of Inspector General → Founded: 2002
+✓ Found: DHS Office of Intelligence and Analysis → Founded: 2002
+✓ Found: National Targeting Center → Founded: 2013
+✓ Found: National Vetting Center → Founded: 2018
+✓ Found: United States Secret Service → Founded: 1865
+✓ Found: Office of Homeland Security Situational Awareness → Founded: 2005
+✓ Found: United States Immigration and Customs Enforcement → Founded: 1891
+
+Crawling category: United States Border Patrol ...
+✓ Found: College of Artesia → Founded: 1950
+✓ Found: Missing in Brooks County → Founded: 2013
+✓ Found: National Border Patrol Council → Founded: 1967
+✓ Found: National Border Patrol Museum → Founded: 1979
+✓ Found: United States Border Patrol → Founded: 1924
+
+Crawling category: United States Border Patrol agents ...
+✓ Found: Silvestre Reyes → Founded: 2008
+✓ Found: George Hunter White → Founded: 1943
+✓ Found: Jaime Zapata → Founded: 2011
+
+Crawling category: Operation Metro Surge ...
+✓ Found: Jacob Frey → Founded: 2013
+✓ Found: 2020s Minnesota fraud scandals → Founded: 2022
+✓ Found: Ilhan Omar → Founded: 1994
+✓ Found: 2026 U.S. immigration enforcement protests → Founded: 1000
+✓ Found: Killing of Renée Good → Founded: 2020
+✓ Found: Kristi Noem → Founded: 2026
+✓ Found: Deportations of U.S. citizens in the second Trump administration → Founded: 1917
+✓ Found: Tim Walz → Founded: 2023
+
+Crawling category: United States Citizenship and Immigration Services ...
+✓ Found: Enumeration Beyond Entry program → Founded: 1970
+✓ Found: Systematic Alien Verification for Entitlements → Founded: 1995
+
+Crawling category: United States Coast Guard ...
+✓ Found: United States Coast Guard → Founded: 1915
+✓ Found: United States Coast Guard Academy → Founded: 1876
+✓ Found: Coast Guard Authorization Act of 2015 → Founded: 1987
+✓ Found: Coast Guard Base Elizabeth City → Founded: 1939
+✓ Found: Coast Guard City → Founded: 1998
+✓ Found: Coast Guard Foundation → Founded: 1969
+✓ Found: Coast Guard Mutual Assistance → Founded: 1941
+✓ Found: Coast Guard Squadron One → Founded: 1965
+✓ Found: Deployable Specialized Forces → Founded: 2007
+✓ Found: History of the United States Coast Guard → Founded: 1790
+✓ Found: History of the United States Coast Guard Auxiliary → Founded: 1955
+✓ Found: Integrated Deepwater System Program → Founded: 2001
+✓ Found: International Ice Patrol → Founded: 1914
+✓ Found: Joint Interagency Task Force South → Founded: 1989
+✓ Found: List of lighthouses in the United States → Founded: 2000
+✓ Found: Maritime Safety and Security Team → Founded: 2002
+✓ Found: MAST Academy → Founded: 2012
+✓ Found: Minamitorishima → Founded: 1942
+✓ Found: Missions of the United States Coast Guard → Founded: 1912
+✓ Found: National Distress System → Founded: 1970
+✓ Found: United States Navy Memorial → Founded: 1779
+✓ Found: Polar Security Cutter program → Founded: 2017
+✓ Found: Rescue 21 → Founded: 1970
+✓ Found: Norman Tanzman → Founded: 1996
+✓ Found: U.S. National Ice Center → Founded: 1976
+✓ Found: United States Coast Guard Auxiliary → Founded: 1939
+✓ Found: United States Coast Guard Auxiliary University Programs → Founded: 2007
+✓ Found: United States Coast Guard Pipe Band → Founded: 2001
+✓ Found: United States Coast Guard Reserve → Founded: 1939
+✓ Found: United States Coast Guard Unit 387 Cryptanalysis Unit → Founded: 1920
+✓ Found: United States Lighthouse Board → Founded: 1939
+✓ Found: Women in the United States Coast Guard → Founded: 1949
+
+Crawling category: United States Coast Guard lists ...
+✓ Found: United States Coast Guard Air Stations → Founded: 1972
+✓ Found: List of United States Coast Guard units (2019) → Founded: 2002
+✓ Found: List of United States Coast Guard radio stations → Founded: 1924
+✓ Found: List of United States Coast Guard stations → Founded: 1920
+✓ Found: United States Coast Guard History and Heritage Sites → Founded: 1900
+
+Crawling category: United States Coast Guard Aviation ...
+✓ Found: Aviation Cadet Training Program (USN) → Founded: 1914
+✓ Found: Chester R. Bender → Founded: 1967
+✓ Found: Coast Guard Air Station Cape Cod → Founded: 1970
+✓ Found: Coast Guard Air Station Salem → Founded: 1935
+✓ Found: Coast Guard Aviation Association → Founded: 1977
+✓ Found: Terry M. Cross → Founded: 1947
+✓ Found: Floyd Bennett Field → Founded: 1939
+✓ Found: LORAN-C transmitter Jupiter → Founded: 1957
+✓ Found: LORAN-C transmitter Searchlight → Founded: 1976
+✓ Found: LT Robert A. Perchard Memorial Trophy → Founded: 1963
+✓ Found: Miami–Opa Locka Executive Airport → Founded: 1925
+
+Crawling category: United States Coast Guard Air Stations ...
+✓ Found: United States Coast Guard Air Stations → Founded: 1972
+✓ Found: Coast Guard Air Station Astoria → Founded: 1964
+✓ Found: Coast Guard Air Station Barbers Point → Founded: 1945
+✓ Found: USCG Air Station Bermuda → Founded: 1952
+✓ Found: Floyd Bennett Field → Founded: 1939
+✓ Found: Coast Guard Air Station Cape Cod → Founded: 1970
+✓ Found: Coast Guard Air Station Corpus Christi → Founded: 1950
+✓ Found: Coast Guard Air Station Dinner Key → Founded: 1917
+✓ Found: Coast Guard Air Station Los Angeles → Founded: 1962
+✓ Found: Coast Guard Air Station Salem → Founded: 1935
+✓ Found: Coast Guard Air Station Traverse City → Founded: 1946
+✓ Found: Coast Guard Air Station Washington → Founded: 1952
+✓ Found: Coast Guard Aviation Station Ten Pound Island → Founded: 1925
+✓ Found: Coast Guard Air Station Detroit → Founded: 1966
+✓ Found: William J. Hughes Technical Center → Founded: 1958
+✓ Found: Coast Guard Air Station New Orleans → Founded: 1955
+✓ Found: Coast Guard Air Station North Bend → Founded: 1974
+✓ Found: Coast Guard Air Station Savannah → Founded: 1963
+✓ Found: Coast Guard Air Station Sitka → Founded: 1944
+
+Crawling category: United States Naval Aviators ...
+✓ Found: Carrier air wing → Founded: 1942
+✓ Found: Aviation Cadet Training Program (USN) → Founded: 1914
+✓ Found: Lee Adler (preservationist) → Founded: 1878
+✓ Found: Andrew M. Allen → Founded: 1968
+✓ Found: Everett Alvarez Jr. → Founded: 2014
+✓ Found: Joseph T. Anderson → Founded: 2007
+✓ Found: John C. Aquilino → Founded: 1941
+✓ Found: Neil Armstrong → Founded: 1958
+✓ Found: Caleb Bailey → Founded: 1830
+✓ Found: F. Lee Bailey → Founded: 1964
+✓ Found: Robert Baird (flying ace) → Founded: 1921
+✓ Found: Walter L. J. Bayler → Founded: 1942
+✓ Found: Trish Beckman → Founded: 2010
+✓ Found: Patrick N. L. Bellinger → Founded: 1914
+✓ Found: Robert O. Bisson → Founded: 1943
+✓ Found: John F. Bolt → Founded: 2582
+✓ Found: George S. Bowman Jr. → Founded: 1952
+✓ Found: Jim Bridenstine → Founded: 2019
+✓ Found: Arthur L. Bristol → Founded: 1941
+✓ Found: David M. Brown → Founded: 2003
+✓ Found: Richard E. Byrd → Founded: 1920
+✓ Found: Godfrey Lowell Cabot → Founded: 1848
+✓ Found: Scott Carpenter → Founded: 1958
+✓ Found: Gerald Carr (astronaut) → Founded: 1984
+✓ Found: Josh A. Cassada → Founded: 2013
+✓ Found: Lawrence Chambers → Founded: 1968
+✓ Found: Donnie Cochran → Founded: 1994
+✓ Found: Alfred A. Cunningham → Founded: 1914
+✓ Found: Joseph J. Dantone → Founded: 1995
+✓ Found: Jack Davis (Illinois politician) → Founded: 1969
+✓ Found: Phillip C. DeLong → Founded: 1950
+✓ Found: Jeremiah Denton → Founded: 1980
+✓ Found: George J. Dufek → Founded: 1956
+✓ Found: Mike Dumont → Founded: 2023
+✓ Found: Edward C. Dyer → Founded: 1943
+✓ Found: Merritt A. Edson → Founded: 1949
+✓ Found: Edwin Edwards → Founded: 2014
+✓ Found: Theodore G. Ellyson → Founded: 1911
+✓ Found: Harvey S. Firestone Jr. → Founded: 2004
+✓ Found: Mitchell Flint → Founded: 1923
+✓ Found: Luis de Florez → Founded: 1930
+✓ Found: James Forrestal → Founded: 1942
+✓ Found: Joe Foss → Founded: 2014
+✓ Found: Daniel V. Gallery → Founded: 1957
+✓ Found: Robert L. Gibson → Founded: 1991
+✓ Found: John Glenn → Founded: 1958
+✓ Found: Richard F. Gordon Jr. → Founded: 1963
+✓ Found: William A. Greene → Founded: 1960
+✓ Found: Alexander G. B. Grosvenor → Founded: 1978
+✓ Found: Ken Harbaugh → Founded: 2021
+✓ Found: Homer S. Hill → Founded: 1969
+✓ Found: Marcus A. Hitchcock → Founded: 1990
+✓ Found: James L. Holloway III → Founded: 1974
+✓ Found: James H. Howard → Founded: 1948
+✓ Found: Stuart H. Ingersoll → Founded: 1937
+✓ Found: Harold June → Founded: 1924
+✓ Found: Charles Keating → Founded: 1968
+✓ Found: Robert P. Keller → Founded: 1950
+✓ Found: Ensign C. Markland Kelly Jr. Award → Founded: 1990
+✓ Found: Mark Kelly → Founded: 2020
+✓ Found: Stanley Kennedy Sr. → Founded: 1946
+✓ Found: Donald Keyhoe → Founded: 1920
+✓ Found: Ernest J. King → Founded: 1878
+✓ Found: George E. R. Kinnear II → Founded: 1999
+✓ Found: Robert Kiyosaki → Founded: 2012
+✓ Found: Matthew L. Klunder → Founded: 1992
+✓ Found: Frank C. Lang → Founded: 1943
+✓ Found: William P. Lawrence → Founded: 1967
+✓ Found: Andrew L. Lewis (admiral) → Founded: 2018
+✓ Found: Jim Lovell → Founded: 1969
+✓ Found: Bob Lutz (businessman) → Founded: 1998
+✓ Found: Christopher Magee (fighter pilot) → Founded: 1948
+✓ Found: Harold M. Martin → Founded: 1951
+✓ Found: John McCain → Founded: 1980
+✓ Found: John S. McCain Sr. → Founded: 1939
+✓ Found: Verne J. McCaul → Founded: 1941
+✓ Found: Eugene McDaniel → Founded: 2010
+✓ Found: Edward Orrick McDonnell → Founded: 1919
+✓ Found: Thomas H. Miller → Founded: 1996
+✓ Found: Donald J. Mitchell → Founded: 1899
+✓ Found: Edgar Mitchell → Founded: 1973
+✓ Found: Jack Mitchell (banker) → Founded: 1937
+✓ Found: Marc Mitscher → Founded: 1917
+✓ Found: Thomas Modly → Founded: 2020
+✓ Found: Frederick T. Moore Jr. → Founded: 1943
+✓ Found: Thomas R. Morgan → Founded: 1959
+✓ Found: Cornelius N. Nooy → Founded: 1943
+✓ Found: Bryan D. O'Connor → Founded: 1986
+✓ Found: Phil Oestricher → Founded: 2015
+✓ Found: Edward O'Hare → Founded: 1943
+✓ Found: Pete Olson → Founded: 5812
+✓ Found: Stephen S. Oswald → Founded: 1998
+✓ Found: Quang X. Pham → Founded: 2012
+✓ Found: Michael Pocalyko → Founded: 2023
+✓ Found: Alfred M. Pride → Founded: 1961
+✓ Found: Arthur W. Radford → Founded: 1927
+✓ Found: James D. Ramage → Founded: 2001
+✓ Found: Félix Rigau Carrera → Founded: 1920
+✓ Found: Kirk Rimer → Founded: 1994
+✓ Found: Thomas H. Robbins Jr. → Founded: 1957
+✓ Found: John Rodgers (naval officer, born 1881) → Founded: 1926
+✓ Found: Ralph K. Rottet → Founded: 1943
+✓ Found: Donald Rumsfeld → Founded: 2003
+✓ Found: Wally Schirra → Founded: 1980
+✓ Found: Isaac Schlossbach → Founded: 1941
+✓ Found: Morton T. Seligman → Founded: 1944
+✓ Found: Thomas G. W. Settle → Founded: 1951
+✓ Found: Alan Shepard → Founded: 1958
+✓ Found: Frederick W. Smith → Founded: 1962
+✓ Found: John Malcolm Smith → Founded: 1945
+✓ Found: Michael J. Smith → Founded: 2004
+✓ Found: James Stockdale → Founded: 1980
+✓ Found: Paul D. Stroop → Founded: 1928
+✓ Found: Orson Swindle → Founded: 2008
+✓ Found: Jack Taylor (swimmer) → Founded: 1947
+✓ Found: Jack C. Taylor → Founded: 1940
+✓ Found: John Thach → Founded: 1960
+✓ Found: Norman Thagard → Founded: 2009
+✓ Found: John B. Totushek → Founded: 1980
+✓ Found: John Henry Towers → Founded: 1919
+✓ Found: Frederick M. Trapnell → Founded: 2015
+✓ Found: Juan Trippe → Founded: 1899
+✓ Found: Frank D. Wagner (admiral) → Founded: 1945
+✓ Found: William J. Wallace (USMC) → Founded: 1945
+✓ Found: Frank Wead → Founded: 1607
+✓ Found: Kenneth Whiting → Founded: 1928
+✓ Found: Charles F. Willis → Founded: 1946
+✓ Found: Dean Woodman → Founded: 1982
+✓ Found: Fern Holland → Founded: 1970
+✓ Found: R. Timothy Ziemer → Founded: 2017
+
+Crawling category: United States Marine Corps pilots of World War II ...
+✓ Found: Jyles Coggins → Founded: 1950
+✓ Found: Robert Claude Maze → Founded: 1944
+✓ Found: Jeremiah Joseph O'Keefe → Founded: 1958
+✓ Found: Stanley M. Rumbough Jr. → Founded: 1952
+✓ Found: John R. Thistlethwaite → Founded: 1939
+✓ Found: Ted Williams → Founded: 1958
+✓ Found: Morrie Yohai → Founded: 1920
+
+Crawling category: United States Marine Corps bomber pilots of World War II ...
+
+Crawling category: United States Naval Flight Officers ...
+✓ Found: Naval flight officer → Founded: 1980
+✓ Found: Lyle Bien → Founded: 1963
+✓ Found: Mark S. Boensel → Founded: 1995
+✓ Found: Benjamin Thurman Hacker → Founded: 1974
+✓ Found: Dan Pedersen → Founded: 1969
+✓ Found: Shawn Skelly → Founded: 2026
+
+Crawling category: United States Navy pilots of World War II ...
+✓ Found: Russell Baker → Founded: 1839
+✓ Found: Cass Ballenger → Founded: 1990
+✓ Found: Bob Barker → Founded: 1994
+✓ Found: Jim Bellows → Founded: 2002
+✓ Found: Charles Blevins → Founded: 1953
+✓ Found: Kingman Brewster Jr. → Founded: 1941
+✓ Found: George H. W. Bush → Founded: 1964
+✓ Found: Norman Butler (polo) → Founded: 1841
+✓ Found: Henry Caruso → Founded: 1966
+✓ Found: Jim Daniell → Founded: 1930
+✓ Found: Richard Daugherty → Founded: 1969
+✓ Found: Frank Evans (politician) → Founded: 2010
+✓ Found: Edward L. Feightner → Founded: 1943
+✓ Found: Peter Flanigan → Founded: 2006
+✓ Found: J. Palmer Gaillard Jr. → Founded: 1946
+✓ Found: George R. Henderson → Founded: 1927
+✓ Found: Bob Howsam → Founded: 1960
+✓ Found: Joseph P. Kennedy Jr. → Founded: 2009
+✓ Found: Nile Kinnick → Founded: 1951
+✓ Found: Paul MacCready → Founded: 1948
+✓ Found: Jack McDonald (ice hockey goaltender) → Founded: 1947
+✓ Found: Hamilton McWhorter III → Founded: 1989
+✓ Found: Norman M. Miller → Founded: 1908
+✓ Found: Chet Murphy → Founded: 1939
+✓ Found: Richard Nolte → Founded: 1925
+✓ Found: Jack O'Neill (businessman) → Founded: 1996
+✓ Found: Whitelaw Reid (journalist) → Founded: 1975
+✓ Found: George Lincoln Rockwell → Founded: 1967
+✓ Found: Jack Roderick (politician) → Founded: 1984
+✓ Found: Richard Schreder → Founded: 1938
+✓ Found: John Sinkankas → Founded: 1982
+✓ Found: Mr. Two Bits → Founded: 2008
+✓ Found: Edgar Uihlein → Founded: 1941
+✓ Found: Dennis Weaver → Founded: 1993
+✓ Found: Karl Weidel → Founded: 1915
+✓ Found: Walter Winika → Founded: 1936
+✓ Found: Tex Winter → Founded: 2012
+
+Crawling category: United States Navy bomber pilots of World War II ...
+✓ Found: Tom Foran → Founded: 1957
+✓ Found: Jack Gentry (entrepreneur) → Founded: 1983
+✓ Found: E. Fay Jones → Founded: 1984
+
+Crawling category: Women United States Naval Aviators ...
+✓ Found: Susan Ahn Cuddy → Founded: 1940
+✓ Found: Nancy S. Lacore → Founded: 2018
+
+Crawling category: Awards and decorations of the United States Coast Guard ...
+✓ Found: Air Medal → Founded: 9158
+✓ Found: Coast Guard Arctic Service Medal → Founded: 1976
+✓ Found: Basic Training Honor Graduate Ribbon → Founded: 1976
+✓ Found: Coast Guard Bicentennial Unit Commendation → Founded: 1990
+✓ Found: Bronze Star Medal → Founded: 9419
+✓ Found: Coast Guard Cross → Founded: 2010
+✓ Found: Combat Action Ribbon → Founded: 1961
+✓ Found: Commandant's Letter of Commendation Ribbon (United States Coast Guard) → Founded: 1979
+✓ Found: Commendation Medal → Founded: 1943
+✓ Found: Distinguished Flying Cross (United States) → Founded: 1926
+✓ Found: Coast Guard Distinguished Service Medal → Founded: 1949
+✓ Found: Coast Guard "E" Ribbon → Founded: 1990
+✓ Found: Enlisted Person of the Year Ribbon → Founded: 1999
+✓ Found: Good Conduct Medal (United States) → Founded: 1869
+✓ Found: Guardian Medal → Founded: 2001
+✓ Found: Legion of Merit → Founded: 1942
+✓ Found: Lifesaving Medal → Founded: 1874
+✓ Found: Marksmanship ribbon → Founded: 1990
+✓ Found: Meritorious Service Medal (United States) → Founded: 1144
+✓ Found: Meritorious Unit Commendation → Founded: 1944
+✓ Found: Navy Cross → Founded: 1919
+✓ Found: Navy Unit Commendation → Founded: 1944
+✓ Found: Overseas Service Ribbon → Founded: 1984
+✓ Found: Purple Heart → Founded: 1782
+✓ Found: Reserve Good Conduct Medal → Founded: 1971
+✓ Found: Sea Service Ribbon → Founded: 2006
+✓ Found: Secretary of Transportation Outstanding Unit Award → Founded: 1994
+✓ Found: Silver Star → Founded: 1918
+✓ Found: Presidential Unit Citation (United States) → Founded: 9075
+
+Crawling category: Badges of the United States Coast Guard ...
+✓ Found: Surfman Badge → Founded: 1878
+
+Crawling category: Medal of Honor ...
+✓ Found: Medal of Honor → Founded: 1916
+✓ Found: Freedoms Foundation → Founded: 1949
+✓ Found: Riverside National Cemetery → Founded: 1976
+✓ Found: National Medal of Honor Museum → Founded: 2022
+
+Crawling category: Recipients of the Medal of Honor ...
+
+Crawling category: Lists of Medal of Honor recipients ...
+✓ Found: List of Medal of Honor recipients → Founded: 1523
+✓ Found: List of Jewish Medal of Honor recipients → Founded: 1861
+✓ Found: List of Chaplain Corps Medal of Honor recipients → Founded: 1775
+✓ Found: List of Medal of Honor recipients educated at the United States Naval Academy → Founded: 1845
+✓ Found: List of Medal of Honor recipients for World War I → Founded: 1919
+
+Crawling category: Recipients of the Medal of Honor by branch of service ...
+
+Crawling category: Civilian recipients of the Medal of Honor ...
+✓ Found: Buffalo Bill → Founded: 1883
+✓ Found: Mary Edwards Walker → Founded: 1830
+
+Crawling category: United States Air Force Medal of Honor recipients ...
+✓ Found: John A. Chapman → Founded: 2018
+✓ Found: Joe M. Jackson → Founded: 2010
+✓ Found: Louis J. Sebille → Founded: 7439
+
+Crawling category: United States Army Air Forces Medal of Honor recipients ...
+✓ Found: Jimmy Doolittle → Founded: 1985
+✓ Found: Leon W. Johnson → Founded: 1904
+✓ Found: Thomas McGuire → Founded: 1943
+
+Crawling category: United States Army Medal of Honor recipients ...
+✓ Found: Stanley T. Adams → Founded: 1951
+✓ Found: Adelbert Ames → Founded: 1906
+✓ Found: Thomas E. Atkins → Founded: 1999
+✓ Found: John Andrew Barnes III → Founded: 2025
+✓ Found: John C. Black → Founded: 1893
+✓ Found: William P. Black → Founded: 1886
+✓ Found: Wilmon W. Blackmar → Founded: 1864
+✓ Found: Erwin R. Bleckley → Founded: 2024
+✓ Found: Uriah Brown → Founded: 1863
+✓ Found: Buffalo Bill → Founded: 1883
+✓ Found: Brian L. Buker → Founded: 2007
+✓ Found: Thomas Burke (Medal of Honor soldier) → Founded: 1862
+✓ Found: Daniel Butterfield → Founded: 1831
+✓ Found: Jose Calugas → Founded: 1990
+✓ Found: Louis H. Carpenter → Founded: 1875
+✓ Found: Edward A. Carter Jr. → Founded: 1944
+✓ Found: Isaac S. Catlin → Founded: 1835
+✓ Found: John F. Chase → Founded: 1888
+✓ Found: Cecil Clay → Founded: 1864
+✓ Found: Robert J. Coffey → Founded: 1887
+✓ Found: Walter H. Cooke → Founded: 1890
+✓ Found: Richard H. Cosgriff → Founded: 1871
+✓ Found: Samuel S. Coursen → Founded: 1950
+✓ Found: David F. Day → Founded: 1914
+✓ Found: John M. Deane → Founded: 1862
+✓ Found: Charles N. DeGlopper → Founded: 1944
+✓ Found: James H. Diamond → Founded: 1945
+✓ Found: Drew Dennis Dix → Founded: 2000
+✓ Found: Francis S. Dodge → Founded: 1877
+✓ Found: Roger Donlon → Founded: 1964
+✓ Found: William J. Donovan → Founded: 1942
+✓ Found: Desmond Doss → Founded: 1990
+✓ Found: Henry A. du Pont → Founded: 1895
+✓ Found: Samuel Edwin Eddy → Founded: 1882
+✓ Found: John McCreath Farquhar → Founded: 1902
+✓ Found: Christian Abraham Fleetwood → Founded: 1860
+✓ Found: Harold A. Furlong → Founded: 1987
+✓ Found: Harold A. Garman → Founded: 2009
+✓ Found: Thomas P. Gere → Founded: 1868
+✓ Found: Eduardo C. Gomez → Founded: 1919
+✓ Found: Gary Gordon → Founded: 1993
+✓ Found: Bruce Alan Grandstaff → Founded: 1947
+✓ Found: Lewis A. Grant → Founded: 1861
+✓ Found: Fitz W. Guerin → Founded: 1876
+✓ Found: John F. Hartranft → Founded: 1860
+✓ Found: Carmel Bernon Harvey Jr. → Founded: 2009
+✓ Found: Webb Hayes → Founded: 1873
+✓ Found: Guy Vernor Henry → Founded: 1864
+✓ Found: Francis J. Herron → Founded: 1859
+✓ Found: Joe Hooper (Medal of Honor) → Founded: 2009
+✓ Found: Charles H. Houghton → Founded: 1914
+✓ Found: Oliver Otis Howard → Founded: 1850
+✓ Found: Thomas W. Hyde → Founded: 1888
+✓ Found: George Alan Ingalls → Founded: 2007
+✓ Found: Daniel Inouye → Founded: 1942
+✓ Found: Bernard J. D. Irwin → Founded: 1862
+✓ Found: Isadore S. Jachman → Founded: 1210
+✓ Found: Jack H. Jacobs → Founded: 1996
+✓ Found: Charles R. Johnson (soldier) → Founded: 1932
+✓ Found: Henry Johnson (World War I soldier) → Founded: 2017
+✓ Found: Jonah Edward Kelley → Founded: 1984
+✓ Found: Charles Kettles → Founded: 1963
+✓ Found: Charles E. Kilbourne → Founded: 1920
+✓ Found: Ernest R. Kouma → Founded: 2014
+✓ Found: Paul Ronald Lambers → Founded: 1942
+✓ Found: Henry Ware Lawton → Founded: 1876
+✓ Found: Charles Lindbergh → Founded: 1945
+✓ Found: Moses A. Luce → Founded: 1842
+✓ Found: George L. Mabry Jr. → Founded: 1945
+✓ Found: Douglas MacArthur → Founded: 1942
+✓ Found: Charles Mattocks → Founded: 1907
+✓ Found: John R. McKinney → Founded: 1945
+✓ Found: George G. McMurtry → Founded: 1917
+✓ Found: Edgar Lee McWethy Jr. → Founded: 2003
+✓ Found: Nelson A. Miles → Founded: 1900
+✓ Found: Franklin D. Miller → Founded: 2002
+✓ Found: Hiroshi Miyamura → Founded: 2018
+✓ Found: Ola L. Mize → Founded: 2015
+✓ Found: Ferenc Zoltán Molnár → Founded: 2003
+✓ Found: Jack C. Montgomery → Founded: 2009
+✓ Found: Jared C. Monti → Founded: 2009
+✓ Found: Audie Murphy honors and awards → Founded: 1994
+✓ Found: Charles P. Murray Jr. → Founded: 1944
+✓ Found: David P. Nash → Founded: 2003
+✓ Found: John Nihill → Founded: 1882
+✓ Found: Luigi Palma di Cesnola → Founded: 1862
+✓ Found: William Jackson Palmer → Founded: 1871
+✓ Found: Samuel I. Parker → Founded: 1918
+✓ Found: William H. Paul → Founded: 1864
+✓ Found: Mike C. Pena → Founded: 1924
+✓ Found: Galusha Pennypacker → Founded: 1859
+✓ Found: Richard A. Penry → Founded: 2003
+✓ Found: Charles E. Phelps → Founded: 1896
+✓ Found: Emory Jenison Pike → Founded: 1876
+✓ Found: Samuel E. Pingree → Founded: 1886
+✓ Found: Philip S. Post → Founded: 1862
+✓ Found: Ralph Puckett → Founded: 1967
+✓ Found: James Pym → Founded: 1893
+✓ Found: Matthew Quay → Founded: 2010
+✓ Found: Ronald E. Ray → Founded: 1970
+✓ Found: Edmund Rice (Medal of Honor) → Founded: 1901
+✓ Found: Eddie Rickenbacker → Founded: 1926
+✓ Found: Harold W. Roberts → Founded: 1917
+✓ Found: Louis R. Rocco → Founded: 1991
+✓ Found: Charles M. Rockefeller → Founded: 1844
+✓ Found: Elmelindo Rodrigues Smith → Founded: 1966
+✓ Found: Charles Calvin Rogers → Founded: 1970
+✓ Found: Theodore Roosevelt → Founded: 1898
+✓ Found: Theodore Roosevelt Jr. → Founded: 1922
+✓ Found: Rufus Saxton → Founded: 1862
+✓ Found: John Schofield → Founded: 1885
+✓ Found: William W. Seay → Founded: 1998
+✓ Found: Alexander Shaler → Founded: 1899
+✓ Found: Richard Thomas Shea → Founded: 1951
+✓ Found: Irwin Shepard → Founded: 1893
+✓ Found: Carl V. Sheridan → Founded: 1945
+✓ Found: Daniel Sickles → Founded: 1867
+✓ Found: John W. Sprague → Founded: 1817
+✓ Found: James Sprayberry → Founded: 1947
+✓ Found: John C. Squires → Founded: 2009
+✓ Found: David S. Stanley → Founded: 2001
+✓ Found: Hazard Stevens → Founded: 1916
+✓ Found: Freddie Stowers → Founded: 1866
+✓ Found: Wager Swayne → Founded: 1881
+✓ Found: Forrester L. Taylor → Founded: 1862
+✓ Found: Joseph H. Thompson → Founded: 1932
+✓ Found: John R. Towle → Founded: 2019
+✓ Found: Benjamin F. Tracy → Founded: 1884
+✓ Found: John Tribe (Medal of Honor) → Founded: 1862
+✓ Found: William B. Turner → Founded: 1914
+✓ Found: Matt Urban → Founded: 1944
+✓ Found: Humbert Roque Versace → Founded: 1988
+✓ Found: Victor Vifquain → Founded: 1879
+✓ Found: Jonathan M. Wainwright (general) → Founded: 1933
+✓ Found: Travis E. Watkins → Founded: 2010
+✓ Found: William G. Whitney → Founded: 1844
+✓ Found: Charles Q. Williams → Founded: 2003
+✓ Found: Benjamin F. Wilson → Founded: 1951
+✓ Found: William H. Withington → Founded: 1873
+✓ Found: Samuel Woodfill → Founded: 1932
+✓ Found: Alvin York → Founded: 1926
+✓ Found: Rodger Young → Founded: 1950
+
+Crawling category: United States Army Air Forces Medal of Honor recipients ...
+✓ Found: Jimmy Doolittle → Founded: 1985
+✓ Found: Leon W. Johnson → Founded: 1904
+✓ Found: Thomas McGuire → Founded: 1943
+
+Crawling category: United States Army Air Forces Medal of Honor recipients ...
+✓ Found: Jimmy Doolittle → Founded: 1985
+✓ Found: Leon W. Johnson → Founded: 1904
+✓ Found: Thomas McGuire → Founded: 1943
+
+Crawling category: United States Coast Guard Medal of Honor recipients ...
+✓ Found: Douglas Albert Munro → Founded: 1942
+
+Crawling category: United States Marine Corps Medal of Honor recipients ...
+✓ Found: Alexander Bonnyman Jr. → Founded: 2015
+✓ Found: Smedley Butler → Founded: 1914
+✓ Found: William Robert Button → Founded: 1919
+✓ Found: George H. Cannon → Founded: 1943
+✓ Found: Kyle Carpenter → Founded: 2013
+✓ Found: Justice M. Chambers → Founded: 1950
+✓ Found: Donald Cook (Medal of Honor) → Founded: 1961
+✓ Found: James L. Day → Founded: 5600
+✓ Found: Bruno Albert Forsterer → Founded: 1900
+✓ Found: Wesley L. Fox → Founded: 2011
+✓ Found: Harold Gonsalves → Founded: 1958
+✓ Found: William G. Harrell → Founded: 1945
+✓ Found: Joseph R. Julian → Founded: 2011
+✓ Found: Jacklyn H. Lucas → Founded: 1977
+✓ Found: Wendell Cushing Neville → Founded: 1898
+✓ Found: Richard A. Pittman → Founded: 2003
+✓ Found: Everett P. Pope → Founded: 1980
+✓ Found: Ed Roski Jr. → Founded: 1948
+✓ Found: David M. Shoup → Founded: 1927
+✓ Found: Joseph Vittori → Founded: 1952
+✓ Found: Hershel W. Williams → Founded: 2018
+
+Crawling category: United States Navy Medal of Honor recipients ...
+✓ Found: Mervyn S. Bennion → Founded: 1910
+✓ Found: Robert Eugene Bush → Founded: 1951
+✓ Found: Vincent R. Capodanno → Founded: 2019
+✓ Found: Wayne Maurice Caron → Founded: 1898
+✓ Found: John P. Cromwell → Founded: 1954
+✓ Found: Samuel David Dealey → Founded: 1944
+✓ Found: Middleton Stuart Elliott → Founded: 1916
+✓ Found: Ernest E. Evans → Founded: 1955
+✓ Found: Frank Jack Fletcher → Founded: 1945
+✓ Found: Eugene B. Fluckey → Founded: 1945
+✓ Found: Paul Frederick Foster → Founded: 1957
+✓ Found: Rufus G. Herring → Founded: 2006
+✓ Found: Jonas H. Ingram → Founded: 1914
+✓ Found: Fred Faulkner Lester → Founded: 1926
+✓ Found: William A. Moffett → Founded: 1918
+✓ Found: Richard O'Kane → Founded: 1943
+✓ Found: Francis Junior Pierce → Founded: 1945
+✓ Found: Lawson P. Ramage → Founded: 1944
+✓ Found: Marvin Glenn Shields → Founded: 1965
+✓ Found: Theodore Stark Wilkinson → Founded: 1944
+
+Crawling category: Recipients of the Medal of Honor by war ...
+
+Crawling category: Non-combat recipients of the Medal of Honor ...
+
+Crawling category: War in Afghanistan (2001–2021) recipients of the Medal of Honor ...
+✓ Found: John A. Chapman → Founded: 2018
+
+Crawling category: American Civil War recipients of the Medal of Honor ...
+✓ Found: Henry E. Tremain → Founded: 1910
+✓ Found: Mary Edwards Walker → Founded: 1830
+
+Crawling category: Battle of Mogadishu (1993) recipients of the Medal of Honor ...
+
+Crawling category: American military personnel killed in the Battle of Mogadishu (1993) ...
+
+Crawling category: Boxer Rebellion recipients of the Medal of Honor ...
+
+Crawling category: Occupation of the Dominican Republic recipients of the Medal of Honor ...
+
+Crawling category: Occupation of Haiti recipients of the Medal of Honor ...
+
+Crawling category: American Indian Wars recipients of the Medal of Honor ...
+
+Crawling category: Iraq War recipients of the Medal of Honor ...
+
+Crawling category: Korean Expedition (1871) recipients of the Medal of Honor ...
+
+Crawling category: Korean War recipients of the Medal of Honor ...
+✓ Found: Louis J. Sebille → Founded: 7439
+✓ Found: Joseph Vittori → Founded: 1952
+
+Crawling category: Occupation of Nicaragua recipients of the Medal of Honor ...
+
+Crawling category: Philippine–American War recipients of the Medal of Honor ...
+
+Crawling category: Samoan Civil War recipients of the Medal of Honor ...
+
+Crawling category: Spanish–American War recipients of the Medal of Honor ...
+
+Crawling category: Battle of Veracruz (1914) recipients of the Medal of Honor ...
+✓ Found: Theodore Stark Wilkinson → Founded: 1944
+
+Crawling category: Vietnam War recipients of the Medal of Honor ...
+✓ Found: John J. Duffy → Founded: 1938
+✓ Found: Joe M. Jackson → Founded: 2010
+
+Crawling category: World War I recipients of the Medal of Honor ...
+
+Crawling category: World War II recipients of the Medal of Honor ...
+✓ Found: Jimmy Doolittle → Founded: 1985
+✓ Found: Leon W. Johnson → Founded: 1904
+✓ Found: Thomas McGuire → Founded: 1943
+✓ Found: Douglas Albert Munro → Founded: 1942
+✓ Found: Hershel W. Williams → Founded: 2018
+
+Crawling category: Battle of Iwo Jima recipients of the Medal of Honor ...
+
+Crawling category: Battle of Normandy recipients of the Medal of Honor ...
+
+Crawling category: Battle of the Bulge recipients of the Medal of Honor ...
+
+Crawling category: Jewish Medal of Honor recipients ...
+✓ Found: List of Jewish Medal of Honor recipients → Founded: 1861
+
+Crawling category: Double Recipients of the Medal of Honor ...
+
+Crawling category: Foreign-born Medal of Honor recipients ...
+
+Crawling category: British-born Medal of Honor recipients ...
+
+Crawling category: English-born Medal of Honor recipients ...
+
+Crawling category: Scottish-born Medal of Honor recipients ...
+
+Crawling category: Welsh-born Medal of Honor recipients ...
+
+Crawling category: Canadian-born Medal of Honor recipients ...
+
+Crawling category: French-born Medal of Honor recipients ...
+
+Crawling category: German-born Medal of Honor recipients ...
+
+Crawling category: Hungarian-born Medal of Honor recipients ...
+
+Crawling category: Irish-born Medal of Honor recipients ...
+
+Crawling category: Mexican-born Medal of Honor recipients ...
+
+Crawling category: Norwegian-born Medal of Honor recipients ...
+
+Crawling category: Swedish-born Medal of Honor recipients ...
+
+Crawling category: Images of American Medal of Honor recipients ...
+
+Crawling category: Purged Medal of Honor recipients ...
+✓ Found: Asa Bird Gardiner → Founded: 1874
+
+Crawling category: Medal of Honor recipient stubs ...
+
+Crawling category: US Coast Guard ribbon symbolism ...
+✓ Found: Basic Training Honor Graduate Ribbon → Founded: 1976
+✓ Found: Coast Guard "E" Ribbon → Founded: 1990
+✓ Found: Coast Guard Bicentennial Unit Commendation → Founded: 1990
+✓ Found: Combat Action Ribbon → Founded: 1961
+✓ Found: Commandant's Letter of Commendation Ribbon (United States Coast Guard) → Founded: 1979
+✓ Found: Enlisted Person of the Year Ribbon → Founded: 1999
+✓ Found: Marksmanship ribbon → Founded: 1990
+✓ Found: Overseas Service Ribbon → Founded: 1984
+✓ Found: Sea Service Ribbon → Founded: 2006
+
+Crawling category: United States Coast Guard Band musicians ...
+✓ Found: Sid Caesar → Founded: 1940
+
+Crawling category: Equipment of the United States Coast Guard ...
+
+Crawling category: Boats of the United States Coast Guard ...
+✓ Found: 52-foot Motor Lifeboat → Founded: 1956
+
+Crawling category: Ships of the United States Coast Guard ...
+✓ Found: First ten Revenue Service cutters → Founded: 1798
+✓ Found: USCGC Acushnet (WMEC-167) → Founded: 1973
+✓ Found: USS Barataria (AVP-33) → Founded: 1945
+✓ Found: USS Barataria (AVP-33) → Founded: 1945
+✓ Found: USS Bering Strait → Founded: 1944
+✓ Found: USS Bering Strait → Founded: 1944
+✓ Found: USCGC Bluebell → Founded: 1945
+✓ Found: USCGC Blueberry → Founded: 6530
+✓ Found: USLHT Cedar → Founded: 0900
+✓ Found: USLHT Cedar → Founded: 0900
+✓ Found: USCGC Cobb → Founded: 1943
+✓ Found: USS Coos Bay → Founded: 1943
+✓ Found: USS Coos Bay → Founded: 1943
+✓ Found: USCGC Evergreen → Founded: 1982
+✓ Found: USS Willoughby (AGP-9) → Founded: 1945
+✓ Found: USS Humboldt → Founded: 1943
+✓ Found: USS Humboldt → Founded: 1943
+✓ Found: United States lightship Huron (LV-103) → Founded: 1893
+✓ Found: Island-class patrol boat squadron → Founded: 1301
+✓ Found: USS Mackinac (AVP-13) → Founded: 1943
+✓ Found: USS Mackinac (AVP-13) → Founded: 1943
+✓ Found: USS Mayflower (PY-1) → Founded: 1904
+✓ Found: USS Mayflower (PY-1) → Founded: 1904
+✓ Found: USS Wachapreague → Founded: 1972
+✓ Found: USCGC Tallapoosa → Founded: 1924
+✓ Found: USS Wachapreague → Founded: 1972
+✓ Found: USS Welborn C. Wood → Founded: 2005
+✓ Found: USS Willoughby (AGP-9) → Founded: 1945
+✓ Found: USS Yakutat → Founded: 1945
+✓ Found: USS Yakutat → Founded: 1945
+
+Crawling category: Ships built by the United States Coast Guard Yard ...
+✓ Found: United States Coast Guard Yard → Founded: 1899
+✓ Found: 52-foot Motor Lifeboat → Founded: 1956
+✓ Found: USCGC Durable → Founded: 1992
+✓ Found: USCGC Mendota (WHEC-69) → Founded: 1969
+
+Crawling category: Ships of the United States Lighthouse Service ...
+✓ Found: Lightship → Founded: 1820
+
+Crawling category: Lightships of the United States ...
+
+Crawling category: Lightships of the United States Navy ...
+
+Crawling category: Ships of the United States Revenue Cutter Service ...
+✓ Found: USRC Hudson → Founded: 1897
+✓ Found: USRC Jackson → Founded: 1834
+✓ Found: USRC James C. Dobbin → Founded: 1877
+✓ Found: USRC Manning → Founded: 1926
+
+Crawling category: First ten Revenue Service cutters ...
+
+Crawling category: Morris-Taney-class cutters ...
+
+Crawling category: Pawtuxet-class cutters ...
+✓ Found: USRC Wayanda → Founded: 1873
+
+Crawling category: United States Coast Guard ship names ...
+
+Crawling category: Ships transferred from the United States Coast Guard to other navies ...
+✓ Found: USCGC White Heath → Founded: 1941
+
+Crawling category: Ships transferred from the United States Coast Guard to the Argentine Navy ...
+
+Crawling category: Zárate-class auxiliary ships ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Bangladesh Navy ...
+
+Crawling category: Hamilton-class cutters of the Bangladesh Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Colombian Navy ...
+
+Crawling category: Reliance-class cutters of the Colombian Navy ...
+✓ Found: USCGC Durable → Founded: 1992
+
+Crawling category: Ships transferred from the United States Coast Guard to the Costa Rica Civil Guard Coast Guard ...
+
+Crawling category: Cape-class cutters of the Costa Rica Civil Guard Coast Guard ...
+
+Crawling category: Point-class cutters of the Costa Rica Civil Guard Coast Guard ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Dominican Navy ...
+
+Crawling category: Acosta-class patrol boats ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Navy of El Salvador ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Estonian Border Guard ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Coast Guard of Georgia ...
+
+Crawling category: Point-class cutters of the Coast Guard of Georgia ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Ghana Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Honduran Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Mexican Navy ...
+
+Crawling category: Point-class cutters of the Mexican Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Nigerian Navy ...
+
+Crawling category: Hamilton-class cutters of the Nigerian Navy ...
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: NNS Thunder → Founded: 1995
+
+Crawling category: Ships transferred from the United States Coast Guard to the Panamanian Public Forces ...
+
+Crawling category: Point-class cutters of the Panamanian Public Forces ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Philippine Navy ...
+
+Crawling category: Hamilton-class cutters of the Philippine Navy ...
+
+Crawling category: Point-class cutters of the Philippine Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Sri Lanka Navy ...
+
+Crawling category: Hamilton-class cutters of the Sri Lanka Navy ...
+✓ Found: SLNS Vijayabahu → Founded: 1919
+
+Crawling category: Reliance-class cutters of the Sri Lanka Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Ukrainian Navy ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Bolivarian Navy of Venezuela ...
+
+Crawling category: Point-class cutters of the Bolivarian Navy of Venezuela ...
+
+Crawling category: Ships transferred from the United States Coast Guard to the Vietnam Coast Guard ...
+
+Crawling category: Hamilton-class cutters of the Vietnam Coast Guard ...
+
+Crawling category: United States Coast Guard ships transferred to the Republic of Vietnam Navy ...
+
+Crawling category: United States naval ship stubs ...
+✓ Found: USS Cassia County → Founded: 1942
+✓ Found: USS John P. Murtha → Founded: 2015
+✓ Found: USNS Range Tracker → Founded: 1961
+✓ Found: USACE Bayfield → Founded: 1946
+
+Crawling category: American Civil War ship stubs ...
+
+Crawling category: Liberty ship stubs ...
+
+Crawling category: United States Navy patrol boat stubs ...
+
+Crawling category: United States submarine stubs ...
+
+Crawling category: United States Navy tugboat stubs ...
+
+Crawling category: 180' class seagoing buoy tenders ...
+
+Crawling category: Acosta-class patrol boats ...
+
+Crawling category: Cactus-class seagoing buoy tenders ...
+
+Crawling category: Iris-class seagoing buoy tenders ...
+
+Crawling category: Mesquite-class seagoing buoy tenders ...
+
+Crawling category: Active-class patrol boats ...
+✓ Found: USCGC Legare (WSC-144) → Founded: 1942
+✓ Found: USCGC Reliance (WSC-150) → Founded: 2000
+
+Crawling category: Algonquin-class cutters ...
+✓ Found: USCGC Comanche (WPG-76) → Founded: 1941
+✓ Found: USCGC Mohawk (WPG-78) → Founded: 2012
+✓ Found: USCGC Onondaga → Founded: 1942
+
+Crawling category: Boats of the United States Coast Guard ...
+✓ Found: 52-foot Motor Lifeboat → Founded: 1956
+
+Crawling category: Cape-class cutters ...
+
+Crawling category: Cape-class cutters of the Royal Bahamas Defence Force ...
+
+Crawling category: Cape-class cutters of the Costa Rica Civil Guard Coast Guard ...
+
+Crawling category: Casco-class cutters ...
+
+Crawling category: Andrés Bonifacio-class frigates ...
+
+Crawling category: Trần Quang Khải-class frigates ...
+✓ Found: USS Wachapreague → Founded: 1972
+✓ Found: USS Yakutat → Founded: 1945
+✓ Found: USS Bering Strait → Founded: 1944
+
+Crawling category: Cherokee-class fleet tugs of the United States Coast Guard ...
+
+Crawling category: Cyclone-class patrol ships ...
+
+Crawling category: Famous-class cutters ...
+✓ Found: Medium endurance cutter → Founded: 2030
+
+Crawling category: Gasconade-class buoy tenders ...
+
+Crawling category: Hamilton-class cutters ...
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: SLNS Vijayabahu → Founded: 1919
+
+Crawling category: Hamilton-class cutters of the Bangladesh Navy ...
+
+Crawling category: Hamilton-class cutters of the Nigerian Navy ...
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: NNS Thunder → Founded: 1995
+
+Crawling category: Hamilton-class cutters of the Philippine Navy ...
+
+Crawling category: Hamilton-class cutters of the Sri Lanka Navy ...
+✓ Found: SLNS Vijayabahu → Founded: 1919
+
+Crawling category: Hamilton-class cutters of the Vietnam Coast Guard ...
+
+Crawling category: Heritage-class cutters ...
+
+Crawling category: High endurance cutters ...
+
+Crawling category: Hamilton-class cutters ...
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: SLNS Vijayabahu → Founded: 1919
+
+Crawling category: Hamilton-class cutters of the Bangladesh Navy ...
+
+Crawling category: Hamilton-class cutters of the Nigerian Navy ...
+✓ Found: NNS Thunder → Founded: 1995
+✓ Found: NNS Thunder → Founded: 1995
+
+Crawling category: Hamilton-class cutters of the Philippine Navy ...
+
+Crawling category: Hamilton-class cutters of the Sri Lanka Navy ...
+✓ Found: SLNS Vijayabahu → Founded: 1919
+
+Crawling category: Hamilton-class cutters of the Vietnam Coast Guard ...
+
+Crawling category: Owasco-class cutters ...
+✓ Found: USCGC Mendota (WHEC-69) → Founded: 1969
+
+Crawling category: Treasury-class cutters ...
+✓ Found: USCGC Duane → Founded: 1965
+✓ Found: USCGC Taney → Founded: 1977
+
+Crawling category: Hollyhock-class tenders ...
+
+Crawling category: Icebreakers of the United States Coast Guard ...
+✓ Found: USCGC Mackinaw (WAGB-83) → Founded: 9000
+✓ Found: Polar Security Cutter program → Founded: 2017
+✓ Found: USCGC Storis (WAGB-21) → Founded: 2013
+
+Crawling category: Bay-class icebreaking tugs ...
+
+Crawling category: Polar-class icebreakers ...
+
+Crawling category: Wind-class icebreakers ...
+✓ Found: USCGC Southwind → Founded: 1954
+
+Crawling category: Wind-class icebreakers of the Canadian Coast Guard ...
+✓ Found: CCGS Labrador → Founded: 1958
+
+Crawling category: Wind-class icebreakers of the Royal Canadian Navy ...
+✓ Found: CCGS Labrador → Founded: 1958
+
+Crawling category: Wind-class icebreakers of the Soviet Navy ...
+✓ Found: USCGC Southwind → Founded: 1954
+
+Crawling category: Wind-class icebreakers of the United States Navy ...
+✓ Found: USCGC Southwind → Founded: 1954
+
+Crawling category: Island-class patrol boats ...
+✓ Found: MV John Paul DeJoria → Founded: 2023
+✓ Found: USCGC Farallon → Founded: 1991
+✓ Found: MV John Paul DeJoria → Founded: 2023
+✓ Found: USCGC Maui → Founded: 2021
+
+Crawling category: Juniper-class seagoing buoy tenders ...
+✓ Found: USCGC Walnut (WLB-205) → Founded: 2005
+
+Crawling category: Kankakee-class buoy tenders ...
+
+Crawling category: Keeper-class cutters ...
+✓ Found: USCGC Katherine Walker → Founded: 1997
+✓ Found: USCGC William Tate → Founded: 1870
+
+Crawling category: Lake-class cutters ...
+
+Crawling category: Banff-class sloops ...
+
+Crawling category: Legend-class cutters ...
+
+Crawling category: Marine Protector-class coastal patrol boats ...
+
+Crawling category: Medium endurance cutters ...
+✓ Found: Medium endurance cutter → Founded: 2030
+
+Crawling category: Famous-class cutters ...
+✓ Found: Medium endurance cutter → Founded: 2030
+
+Crawling category: Reliance-class cutters ...
+✓ Found: Medium endurance cutter → Founded: 2030
+✓ Found: USCGC Durable → Founded: 1992
+
+Crawling category: Reliance-class cutters of the Colombian Navy ...
+✓ Found: USCGC Durable → Founded: 1992
+✓ Found: USCGC Durable → Founded: 1992
+
+Crawling category: Reliance-class cutters of the Sri Lanka Navy ...
+
+Crawling category: Sotoyomo-class medium endurance cutters ...
+✓ Found: USS Wampanoag (ATA-202) → Founded: 2007
+✓ Found: USS Wampanoag (ATA-202) → Founded: 2007
+
+Crawling category: Owasco-class cutters ...
+✓ Found: USCGC Mendota (WHEC-69) → Founded: 1969
+
+Crawling category: Point-class cutters ...
+
+Crawling category: Point-class cutters of the Costa Rica Civil Guard Coast Guard ...
+
+Crawling category: Point-class cutters of the Coast Guard of Georgia ...
+
+Crawling category: Point-class cutters of the Mexican Navy ...
+
+Crawling category: Point-class cutters of the Panamanian Public Forces ...
+
+Crawling category: Point-class cutters of the Philippine Navy ...
+
+Crawling category: Point-class cutters of the Trinidad and Tobago Coast Guard ...
+
+Crawling category: Point-class cutters of the Bolivarian Navy of Venezuela ...
+
+Crawling category: Point-class cutters of the Republic of Vietnam Navy ...
+
+Crawling category: Pamlico-class tenders ...
+
+Crawling category: Red-class coastal buoy tenders ...
+
+Crawling category: Zárate-class auxiliary ships ...
+
+Crawling category: Reliance-class cutters ...
+✓ Found: Medium endurance cutter → Founded: 2030
+✓ Found: USCGC Durable → Founded: 1992
+
+Crawling category: Reliance-class cutters of the Colombian Navy ...
+✓ Found: USCGC Durable → Founded: 1992
+✓ Found: USCGC Durable → Founded: 1992
+
+Crawling category: Reliance-class cutters of the Sri Lanka Navy ...
+
+Crawling category: Sentinel-class cutters ...
+
+Crawling category: Sotoyomo-class medium endurance cutters ...
+✓ Found: USS Wampanoag (ATA-202) → Founded: 2007
+✓ Found: USS Wampanoag (ATA-202) → Founded: 2007
+
+Crawling category: Sycamore-class buoy tenders ...
+
+Crawling category: Thetis-class patrol boats ...
+✓ Found: USCGC Aurora → Founded: 1942
+✓ Found: USCGC Dione → Founded: 1963
+
+Crawling category: Tallapoosa-class cutters ...
+
+Crawling category: Tampa-class cutters ...
+✓ Found: USCGC Tampa (WPG-48) → Founded: 1912
+
+Crawling category: Training ships of the United States Coast Guard ...
+✓ Found: USCGC Eagle (WIX-327) → Founded: 1900
+
+Crawling category: Treasury-class cutters ...
+✓ Found: USCGC Duane → Founded: 1965
+✓ Found: USCGC Taney → Founded: 1977
+
+Crawling category: Ships transferred from the United States Navy to the United States Coast Guard ...
+✓ Found: USS Lowe → Founded: 1946
+✓ Found: USCGC Southwind → Founded: 1954
+✓ Found: USS Trippe (DD-33) → Founded: 1915
+✓ Found: USCGC White Heath → Founded: 1941
+
+Crawling category: Cherokee-class fleet tugs of the United States Coast Guard ...
+
+Crawling category: USCG 65' small harbor tugs ...
+
+Crawling category: White-class coastal buoy tenders ...
+
+Crawling category: United States Coast Guard uniforms ...
+
+Crawling category: History of the United States Coast Guard ...
+✓ Found: List of United States Coast Guard stations → Founded: 1920
+✓ Found: Action of 1 March 1968 → Founded: 0120
+✓ Found: Bureau of Navigation → Founded: 1884
+✓ Found: Bureau of Navigation → Founded: 1884
+✓ Found: Bureau of Navigation → Founded: 1884
+✓ Found: Coast Guard Act → Founded: 1790
+✓ Found: Coast Guard Aviation Association → Founded: 1977
+✓ Found: Martha Coston → Founded: 1859
+✓ Found: Ellenton massacre → Founded: 1871
+✓ Found: Greenland Patrol → Founded: 1941
+✓ Found: Hispanics in the United States Coast Guard → Founded: 1790
+✓ Found: United States Life-Saving Service → Founded: 1848
+✓ Found: Military Sea Services Museum → Founded: 1998
+✓ Found: Nathan F. Cobb → Founded: 1896
+✓ Found: Steamboat Inspection Service → Founded: 1903
+✓ Found: United States Coast Guard History and Heritage Sites → Founded: 1900
+✓ Found: United States oil blockade during Operation Southern Spear → Founded: 2022
+✓ Found: United States Revenue Cutter Service → Founded: 1790
+✓ Found: Vermilion Point → Founded: 1930
+✓ Found: Women in the United States Coast Guard → Founded: 1949
+
+Crawling category: Former installations of the United States Coast Guard ...
+✓ Found: Casco Cove Coast Guard Station → Founded: 1943
+✓ Found: Coast Guard Air Station Salem → Founded: 1935
+✓ Found: Coast Guard Aviation Station Ten Pound Island → Founded: 1925
+✓ Found: Columbia River Quarantine Station → Founded: 1899
+✓ Found: Damariscove Lifesaving Station → Founded: 1874
+✓ Found: Fletcher's Neck Lifesaving Station → Founded: 1874
+✓ Found: LORAN-C transmitter Jupiter → Founded: 1957
+✓ Found: LORAN-C transmitter Searchlight → Founded: 1976
+✓ Found: Marine Hospital Service → Founded: 1889
+✓ Found: St. George Coast Guard Station → Founded: 1851
+✓ Found: United States Coast Guard History and Heritage Sites → Founded: 1900
+✓ Found: West Quoddy Lifesaving Station → Founded: 1874
+✓ Found: Whitehead Lifesaving Station → Founded: 1874
+
+Crawling category: United States Revenue Cutter Service ...
+✓ Found: United States Revenue Cutter Service → Founded: 1790
+✓ Found: United States Coast Guard History and Heritage Sites → Founded: 1900
+
+Crawling category: United States Revenue Cutter Service officers ...
+✓ Found: Frederick C. Billard → Founded: 1790
+✓ Found: Samuel J. Call → Founded: 1903
+✓ Found: Michael A. Healy → Founded: 1889
+✓ Found: Gilbert Knapp → Founded: 1834
+✓ Found: Francis Saltus Van Boskerck → Founded: 1891
+
+Crawling category: SPARS ...
+✓ Found: SPARS → Founded: 1942
+
+Crawling category: SPARS personnel ...
+✓ Found: Olivia Hooker → Founded: 1999
+✓ Found: Dorothy C. Stratton → Founded: 2008
+
+Crawling category: United States Life-Saving Service ...
+✓ Found: United States Life-Saving Service → Founded: 1848
+✓ Found: Lifesaving Medal → Founded: 1874
+✓ Found: United States Coast Guard History and Heritage Sites → Founded: 1900
+
+Crawling category: Life-Saving Service stations ...
+✓ Found: Damariscove Lifesaving Station → Founded: 1874
+✓ Found: Fletcher's Neck Lifesaving Station → Founded: 1874
+✓ Found: Indian River Life-Saving Station → Founded: 1880
+✓ Found: Klipsan Beach Life Saving Station → Founded: 1891
+✓ Found: Two Hearted River → Founded: 1876
+✓ Found: Whitehead Lifesaving Station → Founded: 1874
+
+Crawling category: Life-Saving Service stations on the National Register of Historic Places ...
+✓ Found: American Red Cross Volunteer Life Saving Corps Station → Founded: 1914
+✓ Found: Damariscove Lifesaving Station → Founded: 1874
+✓ Found: Fletcher's Neck Lifesaving Station → Founded: 1874
+✓ Found: Indian River Life-Saving Station → Founded: 1880
+✓ Found: Klipsan Beach Life Saving Station → Founded: 1891
+✓ Found: Whitehead Lifesaving Station → Founded: 1874
+
+Crawling category: United States Life-Saving Service personnel ...
+✓ Found: Joshua James (lifesaver) → Founded: 1888
+✓ Found: Joseph Napier (USCG) → Founded: 1876
+
+Crawling category: Works about the United States Coast Guard ...
+
+Crawling category: Films about the United States Coast Guard ...
+✓ Found: The Day of the Dolphin → Founded: 1968
+
+Crawling category: Television shows about the United States Coast Guard ...
+
+Crawling category: United States Coast Guard images ...
+
+Crawling category: Installations of the United States Coast Guard ...
+✓ Found: List of United States Coast Guard stations → Founded: 1920
+✓ Found: Casco Cove Coast Guard Station → Founded: 1943
+
+Crawling category: United States Coast Guard Air Stations ...
+✓ Found: United States Coast Guard Air Stations → Founded: 1972
+✓ Found: Coast Guard Air Station Astoria → Founded: 1964
+✓ Found: Coast Guard Air Station Barbers Point → Founded: 1945
+✓ Found: USCG Air Station Bermuda → Founded: 1952
+✓ Found: Floyd Bennett Field → Founded: 1939
+✓ Found: Coast Guard Air Station Cape Cod → Founded: 1970
+✓ Found: Coast Guard Air Station Corpus Christi → Founded: 1950
+✓ Found: Coast Guard Air Station Dinner Key → Founded: 1917
+✓ Found: Coast Guard Air Station Los Angeles → Founded: 1962
+✓ Found: Coast Guard Air Station Salem → Founded: 1935
+✓ Found: Coast Guard Air Station Traverse City → Founded: 1946
+✓ Found: Coast Guard Air Station Washington → Founded: 1952
+✓ Found: Coast Guard Aviation Station Ten Pound Island → Founded: 1925
+✓ Found: Coast Guard Air Station Detroit → Founded: 1966
+✓ Found: William J. Hughes Technical Center → Founded: 1958
+✓ Found: Coast Guard Air Station New Orleans → Founded: 1955
+✓ Found: Coast Guard Air Station North Bend → Founded: 1974
+✓ Found: Coast Guard Air Station Savannah → Founded: 1963
+✓ Found: Coast Guard Air Station Sitka → Founded: 1944
+
+Crawling category: United States Coast Guard bases ...
+✓ Found: Coast Guard Base Ketchikan → Founded: 1920
+✓ Found: Coast Guard Island → Founded: 1931
+✓ Found: Lake Tahoe → Founded: 1864
+✓ Found: Grand Haven, Michigan → Founded: 1812
+✓ Found: United States Coast Guard Yard → Founded: 1899
+✓ Found: USCG Activities Europe → Founded: 1960
+
+Crawling category: Former installations of the United States Coast Guard ...
+✓ Found: Casco Cove Coast Guard Station → Founded: 1943
+✓ Found: Coast Guard Air Station Salem → Founded: 1935
+✓ Found: Coast Guard Aviation Station Ten Pound Island → Founded: 1925
+✓ Found: Columbia River Quarantine Station → Founded: 1899
+✓ Found: Damariscove Lifesaving Station → Founded: 1874
+✓ Found: Fletcher's Neck Lifesaving Station → Founded: 1874
+✓ Found: LORAN-C transmitter Jupiter → Founded: 1957
+✓ Found: LORAN-C transmitter Searchlight → Founded: 1976
+✓ Found: Marine Hospital Service → Founded: 1889
+✓ Found: St. George Coast Guard Station → Founded: 1851
+✓ Found: United States Coast Guard History and Heritage Sites → Founded: 1900
+✓ Found: West Quoddy Lifesaving Station → Founded: 1874
+✓ Found: Whitehead Lifesaving Station → Founded: 1874
+
+Crawling category: United States Coast Guard schools and training ...
+✓ Found: Coast Guard Training Center Yorktown → Founded: 1998
+✓ Found: Special Missions Training Center → Founded: 2004
+✓ Found: United States Coast Guard Training Center Cape May → Founded: 1918
+✓ Found: Officer candidate school → Founded: 1930
+
+Crawling category: United States Coast Guard Academy ...
+✓ Found: Black cadets at the United States Coast Guard Academy → Founded: 1876
+✓ Found: USCGC Eagle (WIX-327) → Founded: 1900
+✓ Found: Naval Academy Preparatory School → Founded: 1920
+✓ Found: United States Coast Guard Cutters → Founded: 1942
+
+Crawling category: Coast Guard Bears ...
+✓ Found: Caleb Giddings → Founded: 2010
+
+Crawling category: Coast Guard Bears athletic directors ...
+✓ Found: Otto Graham → Founded: 1999
+
+Crawling category: Coast Guard Bears baseball ...
+
+Crawling category: Coast Guard Bears baseball coaches ...
+
+Crawling category: Coast Guard Bears baseball players ...
+
+Crawling category: Coast Guard Bears men's basketball ...
+
+Crawling category: Coast Guard Bears men's basketball coaches ...
+
+Crawling category: Coast Guard Bears coaches ...
+
+Crawling category: Coast Guard Bears baseball coaches ...
+
+Crawling category: Coast Guard Bears men's basketball coaches ...
+
+Crawling category: Coast Guard Bears football coaches ...
+✓ Found: Otto Graham → Founded: 1999
+
+Crawling category: Coast Guard Bears rowing coaches ...
+
+Crawling category: Coast Guard Bears football ...
+✓ Found: Secretaries Cup → Founded: 1981
+
+Crawling category: Coast Guard Bears football bowl games ...
+
+Crawling category: Coast Guard Bears football coaches ...
+✓ Found: Otto Graham → Founded: 1999
+
+Crawling category: Coast Guard Bears football players ...
+
+Crawling category: Coast Guard Bears football seasons ...
+
+Crawling category: Coast Guard Bears rowing ...
+
+Crawling category: Coast Guard Bears rowing coaches ...
+
+Crawling category: United States Coast Guard Academy people ...
+
+Crawling category: United States Coast Guard Academy alumni ...
+✓ Found: Thad Allen → Founded: 2010
+✓ Found: Chester R. Bender → Founded: 1967
+✓ Found: Melissa Bert → Founded: 2016
+✓ Found: Terry M. Cross → Founded: 1947
+✓ Found: J. William Kime → Founded: 1991
+✓ Found: G. William Miller → Founded: 1990
+✓ Found: Francis Saltus Van Boskerck → Founded: 1891
+
+Crawling category: Coast Guard Bears baseball players ...
+
+Crawling category: Coast Guard Bears football players ...
+
+Crawling category: Coast Guard Bears athletic directors ...
+✓ Found: Otto Graham → Founded: 1999
+
+Crawling category: Coast Guard Bears coaches ...
+
+Crawling category: Coast Guard Bears baseball coaches ...
+
+Crawling category: Coast Guard Bears men's basketball coaches ...
+
+Crawling category: Coast Guard Bears football coaches ...
+✓ Found: Otto Graham → Founded: 1999
+
+Crawling category: Coast Guard Bears rowing coaches ...
+
+Crawling category: United States Coast Guard stations ...
+✓ Found: List of United States Coast Guard stations → Founded: 1920
+✓ Found: United States Coast Guard Air Stations → Founded: 1972
+✓ Found: ANT Coos Bay → Founded: 1976
+✓ Found: Assateague Beach Coast Guard Station → Founded: 2015
+✓ Found: Bogue Banks → Founded: 1910
+✓ Found: Coast Guard Base Cape Cod → Founded: 2014
+✓ Found: Coast Guard Station Burlington → Founded: 1948
+✓ Found: Coast Guard Station Cape Disappointment → Founded: 1968
+✓ Found: Coast Guard Station Eatons Neck → Founded: 1849
+✓ Found: Coast Guard Station Golden Gate → Founded: 1877
+✓ Found: Coast Guard Station Grand Haven → Founded: 1877
+✓ Found: Coast Guard Base Ketchikan → Founded: 1920
+✓ Found: Coast Guard Station Menemsha → Founded: 1895
+✓ Found: Coast Guard Station New London → Founded: 1997
+✓ Found: Coast Guard Station Panama City → Founded: 1933
+✓ Found: Coast Guard Station Point Adams → Founded: 1888
+✓ Found: Coast Guard Station San Juan → Founded: 1993
+✓ Found: Coast Guard Station South Padre Island → Founded: 1881
+✓ Found: Coast Guard Station Toms River → Founded: 1854
+✓ Found: Fort Baker → Founded: 1901
+✓ Found: Grand Isle, Louisiana → Founded: 2017
+✓ Found: Port Clarence Coast Guard Station → Founded: 1992
+✓ Found: Port Orford Heads State Park → Founded: 1976
+
+Crawling category: United States Coast Guard job titles ...
+✓ Found: Commandant of the Coast Guard → Founded: 1869
+✓ Found: Damage controlman → Founded: 1948
+✓ Found: Electrician's Mate → Founded: 1883
+✓ Found: Sector commander → Founded: 1939
+✓ Found: Maritime Law Enforcement Specialist → Founded: 2010
+✓ Found: Sector commander → Founded: 1939
+✓ Found: Sector commander → Founded: 1939
+
+Crawling category: Chaplains of the United States Coast Guard ...
+
+Crawling category: Vice Commandants of the United States Coast Guard ...
+✓ Found: Merlin O'Neill → Founded: 1954
+
+Crawling category: United States Coast Guard Legal Division ...
+✓ Found: Coast Guard Court of Criminal Appeals → Founded: 2024
+
+Crawling category: Judge advocates general of the United States Coast Guard ...
+
+Crawling category: Military ranks of the United States Coast Guard ...
+✓ Found: General officers in the United States → Founded: 1944
+✓ Found: Admiral (United States) → Founded: 1946
+✓ Found: Cadet → Founded: 1958
+✓ Found: Chief petty officer (United States) → Founded: 1893
+✓ Found: Command master chief petty officer → Founded: 2003
+✓ Found: Ensign (rank) → Founded: 1789
+✓ Found: Senior chief petty officer → Founded: 1958
+✓ Found: Warrant officer (United States) → Founded: 1941
+
+Crawling category: United States Coast Guard personnel ...
+✓ Found: Richard Carrier → Founded: 2002
+
+Crawling category: United States Coast Guard personnel by war ...
+
+Crawling category: United States Coast Guard personnel of the Korean War ...
+✓ Found: Gil Carmichael → Founded: 1961
+✓ Found: Hal Lindsey → Founded: 1969
+✓ Found: Merlin O'Neill → Founded: 1954
+✓ Found: Arnold Palmer → Founded: 1950
+
+Crawling category: United States Coast Guard personnel of World War II ...
+✓ Found: Eddie Albert → Founded: 1975
+✓ Found: Eddie Barry (ice hockey) → Founded: 1965
+✓ Found: Oliver F. Berry → Founded: 1946
+✓ Found: Cy Block → Founded: 1997
+✓ Found: Humphrey Bogart → Founded: 1937
+✓ Found: Frank Brimsek → Founded: 1937
+✓ Found: Sid Caesar → Founded: 1940
+✓ Found: Reby Cary → Founded: 1948
+✓ Found: Edwin Louis Cole → Founded: 1984
+✓ Found: Valentine Davies → Founded: 1961
+✓ Found: Jack Dempsey → Founded: 1926
+✓ Found: William J. Dorgan → Founded: 1964
